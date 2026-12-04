@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>HaltMap — Solana Corporate-Action Quoting Controls</title>
+<style>
+  :root {
+    --bg:#f8f9fa; --surface:#ffffff; --border:#dadce0; --border-soft:#e8eaed;
+    --text:#202124; --muted:#5f6368; --blue:#1a73e8; --blue-bg:#e8f0fe; --blue-ink:#1967d2;
+    --red-bg:#fce8e6; --red-ink:#c5221f; --green-bg:#e6f4ea; --green-ink:#137333;
+    --amber-bg:#fef7e0; --amber-ink:#b06000;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Google Sans",Roboto,system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--text); line-height:1.5; -webkit-font-smoothing:antialiased; }
+  header { background:var(--surface); border-bottom:1px solid var(--border); position:sticky; top:0; z-index:10; }
+  .head-inner { max-width:1120px; margin:0 auto; padding:14px 20px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; }
+  .brand { display:flex; align-items:center; gap:10px; }
+  .logo-dot { width:10px; height:10px; border-radius:50%; background:var(--blue); box-shadow:0 0 0 4px var(--blue-bg); }
+  h1 { margin:0; font-size:1.2rem; font-weight:600; letter-spacing:-0.01em; color:var(--text); }
+  .brand-sub { color:var(--muted); font-size:0.84rem; margin-left:4px; }
+  .chip { display:inline-flex; align-items:center; gap:6px; padding:5px 12px; border-radius:999px; font-size:0.75rem; font-weight:500; background:var(--blue-bg); color:var(--blue-ink); }
+  .wrap { max-width:1120px; margin:0 auto; padding:24px 20px 56px; }
+  .metrics { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:14px; margin-bottom:20px; }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:16px 18px; }
+  .k-label { font-size:0.75rem; font-weight:500; color:var(--muted); letter-spacing:0.02em; }
+  .k-val { font-size:1.05rem; font-weight:600; margin-top:6px; color:var(--text); word-break:break-all; }
+  .k-sub { font-size:0.78rem; color:var(--muted); margin-top:4px; word-break:break-all; }
+  .panel { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 20px; margin-bottom:20px; }
+  .panel-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:12px; }
+  .panel-title { font-size:0.95rem; font-weight:600; margin:0; }
+  .slider-row { display:flex; align-items:center; gap:14px; flex-wrap:wrap; margin:8px 0 14px; }
+  input[type=range] { flex:1; min-width:220px; accent-color:var(--blue); cursor:pointer; }
+  .btns { display:flex; flex-wrap:wrap; gap:8px; }
+  button { background:var(--surface); color:var(--text); border:1px solid var(--border); padding:8px 14px; border-radius:999px; font-size:0.82rem; font-weight:500; cursor:pointer; transition:background .15s,border-color .15s; }
+  button:hover { background:#f1f3f4; border-color:#bdc1c6; }
+  button.primary { background:var(--blue); border-color:var(--blue); color:#fff; }
+  button.primary:hover { background:#1765cc; }
+  .table-wrap { background:var(--surface); border:1px solid var(--border); border-radius:12px; overflow-x:auto; }
+  table { width:100%; border-collapse:collapse; min-width:680px; }
+  th, td { text-align:left; padding:14px 16px; border-bottom:1px solid var(--border-soft); font-size:0.87rem; vertical-align:top; }
+  th { font-size:0.74rem; font-weight:600; color:var(--muted); text-transform:uppercase; letter-spacing:0.04em; background:#f8f9fa; }
+  tr.row { cursor:pointer; transition:background .12s; }
+  tr.row:hover { background:#f8f9fa; }
+  tr:last-child td { border-bottom:none; }
+  .badge { display:inline-block; padding:4px 10px; border-radius:999px; font-size:0.74rem; font-weight:600; letter-spacing:0.01em; }
+  .HOLD_QUOTES { background:var(--red-bg); color:var(--red-ink); }
+  .KEEP_QUOTING { background:var(--green-bg); color:var(--green-ink); }
+  .READY_TO_RESUME { background:var(--blue-bg); color:var(--blue-ink); }
+  .REVIEW { background:var(--amber-bg); color:var(--amber-ink); }
+  .detail { background:#f8f9fa; padding:16px 20px; font-size:0.82rem; color:#3c4043; border-bottom:1px solid var(--border); }
+  .detail-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:10px 18px; }
+  .mono { font-family:"Roboto Mono",ui-monospace,SFMono-Regular,Menlo,monospace; font-size:0.78rem; color:#3c4043; }
+  footer { margin-top:26px; padding-top:16px; border-top:1px solid var(--border); display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; font-size:0.78rem; color:var(--muted); }
+  a { color:var(--blue); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+</style>
+</head>
+<body>
+<header>
+  <div class="head-inner">
+    <div class="brand">
+      <span class="logo-dot"></span>
+      <h1>HaltMap</h1>
+      <span class="brand-sub">Solana Corporate-Action Quoting Controls</span>
+    </div>
+    <span class="chip" id="modeBadge">Loading mainnet snapshot…</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="metrics">
+    <div class="card">
+      <div class="k-label">Issuer Asset (Token-2022)</div>
+      <div class="k-val" id="assetVal">—</div>
+      <div class="k-sub mono" id="mintVal">—</div>
+    </div>
+    <div class="card">
+      <div class="k-label">Onchain Scaled UI Multiplier</div>
+      <div class="k-val" id="multVal">—</div>
+      <div class="k-sub" id="effVal">—</div>
+    </div>
+    <div class="card">
+      <div class="k-label">Onchain Token-2022 Pause Flag</div>
+      <div class="k-val" id="pauseVal">—</div>
+      <div class="k-sub">Tracked separately from desk quote policy</div>
+    </div>
+    <div class="card">
+      <div class="k-label">Capture Provenance</div>
+      <div class="k-val" id="slotVal">—</div>
+      <div class="k-sub" id="capVal">—</div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head">
+      <h2 class="panel-title">Desk Replay Timeline (Scheduled Activation T0 · Hold Policy ±15m)</h2>
+      <span class="chip mono" id="offsetLabel">T − 5 min</span>
+    </div>
+    <div class="slider-row">
+      <input type="range" id="timeSlider" min="-30" max="30" value="-5" step="1" />
+    </div>
+    <div class="btns">
+      <button onclick="setOffset(-25)">T − 25m · Pre-Window</button>
+      <button onclick="setOffset(-5)">T − 5m · Inside Hold Window</button>
+      <button onclick="setOffset(20)">T + 20m · Reopen Evidence Gate</button>
+      <button class="primary" onclick="exportDecision()">Export Decision JSON</button>
+    </div>
+  </section>
+
+  <section class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Market &amp; Desk Role</th>
+          <th>Exposure</th>
+          <th>Desk Decision</th>
+          <th>Evidence Summary (Click row to inspect proof)</th>
+        </tr>
+      </thead>
+      <tbody id="marketBody"></tbody>
+    </table>
+  </section>
+
+  <footer>
+    <div><strong>Data Attribution:</strong> Powered by <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">CoinGecko API</a> (Analyst Plan: Megafilter <code>rwa_stock</code>, Pools Multi, 1s OHLCV, Trades Range) + Solana Mainnet RPC.</div>
+    <div>Zero-key static replay · <a href="https://github.com/Nikhilbharti284/haltmap" target="_blank" rel="noopener">GitHub Repository</a></div>
+  </footer>
+</main>
+
+<script>
+let SNAP = null;
+let OPEN_IDX = 1;
+const POLICY = { pre_hold_sec: 900, post_hold_sec: 900, min_clean_trades: 2, max_obs_age_sec: 600, min_reserve_usd: 10000 };
+
+function evalMarket(m, ev, evalTs, refFresh) {
+  const target = ev.target_mint;
+  const act = ev.activation_ts;
+  const winStart = act - POLICY.pre_hold_sec;
+  const winEnd = act + POLICY.post_hold_sec;
+  const rpc = m.rpc_verification;
+
+  if (!rpc.program_supported) {
+    return { decision: "REVIEW", exposure: "UNVERIFIED_PROGRAM", reasons: ["UNSUPPORTED_POOL_PROGRAM", "MANUAL_MINT_VERIFICATION_REQUIRED"], summary: `Program ${rpc.program_owner} is outside supported Raydium CLMM/CPMM decoders.` };
+  }
+  const hasTarget = rpc.mint_0 === target || rpc.mint_1 === target;
+  if (!hasTarget) {
+    return { decision: "KEEP_QUOTING", exposure: "NONE", reasons: ["NO_ONCHAIN_MINT_MATCH"], summary: `Decoded pool mints (${rpc.mint_0.slice(0,6)}…, ${rpc.mint_1.slice(0,6)}…) do not match ${ev.symbol}.` };
+  }
+  const exposure = m.cg_quote_mint === target ? "INDIRECT_QUOTE_EXPOSURE" : "DIRECT_STOCK_EXPOSURE";
+  if (ev.onchain_paused) {
+    return { decision: "HOLD_QUOTES", exposure, reasons: ["ONCHAIN_TOKEN2022_PAUSED", exposure], summary: "Token-2022 pausableConfig.paused is True on Solana." };
+  }
+  if (evalTs < winStart) {
+    const mins = Math.floor((winStart - evalTs) / 60);
+    return { decision: "KEEP_QUOTING", exposure, reasons: ["PRE_WINDOW_ACTIVE", exposure], summary: `Matched ${ev.symbol} onchain. Scheduled desk hold begins in ${mins} min.` };
+  }
+  if (evalTs >= winStart && evalTs <= winEnd) {
+    return { decision: "HOLD_QUOTES", exposure, reasons: ["INSIDE_DESK_CORPORATE_ACTION_WINDOW", exposure], summary: `Hold this desk's quotes. Verified ${ev.symbol} mint inside pool at RPC slot ${rpc.rpc_slot}.` };
+  }
+  const cleanPost = (m.trades || []).filter(t => !t.is_anomalous && t.ts >= act && t.ts <= evalTs);
+  const anomPost = (m.trades || []).filter(t => t.is_anomalous && t.ts >= act && t.ts <= evalTs);
+  const latestTs = cleanPost.length ? Math.max(...cleanPost.map(t => t.ts)) : null;
+  const obsAge = latestTs !== null ? (evalTs - latestTs) : null;
+  const blocking = [];
+  if (cleanPost.length < POLICY.min_clean_trades) blocking.push("INSUFFICIENT_POST_ACTIVATION_CLEAN_TRADES");
+  if (obsAge === null || obsAge > POLICY.max_obs_age_sec) blocking.push("STALE_OR_MISSING_FRESH_OBSERVATION");
+  if ((m.reserve_usd || 0) < POLICY.min_reserve_usd) blocking.push("BELOW_MIN_LIQUIDITY_THRESHOLD");
+  if (!refFresh) blocking.push("REFERENCE_VENUE_NOT_FRESH");
+  if (!blocking.length) {
+    return { decision: "READY_TO_RESUME", exposure, reasons: ["REOPENING_EVIDENCE_SATISFIED", exposure], summary: `${cleanPost.length} clean post-activation prints (${anomPost.length} anomalous excluded); latest ${obsAge}s ago; reference venue fresh.` };
+  }
+  return { decision: "REVIEW", exposure, reasons: [...blocking, exposure], summary: `Only ${cleanPost.length} clean post-activation prints (${anomPost.length} anomalous excluded); obs age=${obsAge}s.` };
+}
+
+function render() {
+  if (!SNAP) return;
+  const offsetMin = parseInt(document.getElementById("timeSlider").value, 10);
+  document.getElementById("offsetLabel").textContent = offsetMin === 0 ? "T0 · Activation" : (offsetMin > 0 ? `T + ${offsetMin} min` : `T − ${Math.abs(offsetMin)} min`);
+  const ev = SNAP.event;
+  const evalTs = ev.activation_ts + offsetMin * 60;
+
+  const refM = SNAP.markets.find(x => x.pool_address === ev.reference_pool);
+  const refClean = refM ? (refM.trades || []).filter(t => !t.is_anomalous && t.ts >= ev.activation_ts && t.ts <= evalTs) : [];
+  const refLatest = refClean.length ? Math.max(...refClean.map(t => t.ts)) : null;
+  const refFresh = refLatest !== null && (evalTs - refLatest) <= POLICY.max_obs_age_sec;
+
+  const tbody = document.getElementById("marketBody");
+  tbody.innerHTML = "";
+  SNAP.markets.forEach((m, idx) => {
+    const res = evalMarket(m, ev, evalTs, refFresh);
+    const tr = document.createElement("tr");
+    tr.className = "row";
+    tr.onclick = () => { OPEN_IDX = (OPEN_IDX === idx ? -1 : idx); render(); };
+    tr.innerHTML = `
+      <td><strong>${m.pair_name}</strong><div class="k-sub">${m.desk_role}</div></td>
+      <td><span class="mono">${res.exposure}</span></td>
+      <td><span class="badge ${res.decision}">${res.decision}</span></td>
+      <td>${res.summary}</td>
+    `;
+    tbody.appendChild(tr);
+
+    if (OPEN_IDX === idx) {
+      const dtr = document.createElement("tr");
+      const rpc = m.rpc_verification;
+      dtr.innerHTML = `<td colspan="4" class="detail"><div class="detail-grid">
+        <div><strong>Pool Address</strong><div class="mono">${m.pool_address}</div></div>
+        <div><strong>Solana Program (${rpc.program_label})</strong><div class="mono">${rpc.program_owner}</div></div>
+        <div><strong>Decoded Onchain Mints (Slot ${rpc.rpc_slot})</strong><div class="mono">0: ${rpc.mint_0 || "unverified"}<br>1: ${rpc.mint_1 || "unverified"}</div></div>
+        <div><strong>CoinGecko Analyst Evidence</strong><div>Liquidity: $${Math.round(m.reserve_usd).toLocaleString()} · 24h Vol: $${Math.round(m.volume_24h_usd).toLocaleString()}<br>1s Candles: ${m.ohlcv_1s_count} · Captured Trades: ${(m.trades||[]).length}</div></div>
+        <div style="grid-column:1/-1;"><strong>Deterministic Reason Codes:</strong> <span class="mono">${res.reasons.join(", ")}</span></div>
+      </div></td>`;
+      tbody.appendChild(dtr);
+    }
+  });
+}
+
+function setOffset(v) { document.getElementById("timeSlider").value = v; render(); }
+
+function exportDecision() {
+  if (!SNAP) return;
+  const offsetMin = parseInt(document.getElementById("timeSlider").value, 10);
+  const ev = SNAP.event;
+  const evalTs = ev.activation_ts + offsetMin * 60;
+  const refM = SNAP.markets.find(x => x.pool_address === ev.reference_pool);
+  const refClean = refM ? (refM.trades || []).filter(t => !t.is_anomalous && t.ts >= ev.activation_ts && t.ts <= evalTs) : [];
+  const refLatest = refClean.length ? Math.max(...refClean.map(t => t.ts)) : null;
+  const refFresh = refLatest !== null && (evalTs - refLatest) <= POLICY.max_obs_age_sec;
+
+  const record = {
+    tool: "HaltMap",
+    mode: SNAP.mode_label,
+    captured_at_iso: SNAP.captured_at_iso,
+    rpc_slot: SNAP.rpc_slot,
+    eval_offset_minutes: offsetMin,
+    eval_ts: evalTs,
+    event: ev,
+    policy: POLICY,
+    decisions: SNAP.markets.map(m => ({ pool_address: m.pool_address, pair_name: m.pair_name, ...evalMarket(m, ev, evalTs, refFresh) })),
+    attribution: SNAP.attribution,
+  };
+  const blob = new Blob([JSON.stringify(record, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `haltmap-decision-T${offsetMin >= 0 ? "+" : ""}${offsetMin}m.json`;
+  a.click();
+}
+
+document.getElementById("timeSlider").addEventListener("input", render);
+
+fetch("./snapshot.json").then(r => r.json()).then(data => {
+  SNAP = data;
+  const ev = data.event;
+  document.getElementById("modeBadge").textContent = data.mode_label;
+  document.getElementById("assetVal").textContent = `${ev.symbol} (Token-2022)`;
+  document.getElementById("mintVal").textContent = ev.target_mint;
+  document.getElementById("multVal").textContent = `${ev.onchain_recorded_multiplier.toFixed(6)} → ${ev.onchain_recorded_new_multiplier.toFixed(6)}`;
+  document.getElementById("effVal").textContent = `Onchain effective TS: ${ev.onchain_recorded_effective_ts}`;
+  document.getElementById("pauseVal").textContent = ev.onchain_paused ? "PAUSED (True)" : "ACTIVE (paused = False)";
+  document.getElementById("slotVal").textContent = `RPC Slot ${data.rpc_slot}`;
+  document.getElementById("capVal").textContent = `${data.captured_at_iso} · ${data.megafilter_rwa_stock_count} rwa_stock pools`;
+  render();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,2310 @@
+{
+  "captured_at": 1796371154,
+  "captured_at_iso": "2026-12-04T07:59:14+00:00",
+  "rpc_slot": 477298492,
+  "mode_label": "LIVE MAINNET SNAPSHOT \u2014 DESK REHEARSAL (Real Solana RPC + CoinGecko Analyst Data)",
+  "megafilter_rwa_stock_count": 20,
+  "event": {
+    "event_id": "spyx-multiplier-rehearsal-01",
+    "symbol": "SPYx",
+    "target_mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+    "activation_ts": 1796369354,
+    "onchain_recorded_multiplier": 1.0057321559499792,
+    "onchain_recorded_new_multiplier": 1.007474126658766,
+    "onchain_recorded_effective_ts": 1793454300,
+    "onchain_paused": false,
+    "pause_authority": "JDq14BWvqCRFNu1krb12bcRpbGtJZ1FLEakMw6FdxJNs",
+    "reference_pool": "6truu3rZuiB9rKQg4VYC3Dt3QwV7DgwGqXrYUcrvnDDE",
+    "source_note": "Onchain Token-2022 scaledUiAmountConfig & pausableConfig verified on Solana mainnet; rehearsal hold window aligned to live captured trade timeline."
+  },
+  "markets": [
+    {
+      "pool_address": "6truu3rZuiB9rKQg4VYC3Dt3QwV7DgwGqXrYUcrvnDDE",
+      "pair_name": "SPYx / USDC",
+      "desk_role": "Direct Stock Reference Venue (SPYx)",
+      "reserve_usd": 1958079.7808,
+      "volume_24h_usd": 516727.438457842,
+      "base_price_usd": 736.1738940314805,
+      "cg_base_mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+      "cg_quote_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "rpc_verification": {
+        "found": true,
+        "program_owner": "CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK",
+        "program_label": "raydium_clmm",
+        "program_supported": true,
+        "mint_0": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+        "mint_1": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "data_len": 1544,
+        "rpc_slot": 477298492
+      },
+      "ohlcv_1s_count": 25,
+      "latest_candle_ts": 1796370913,
+      "trades": [
+        {
+          "tx_hash": "5yVc7j4hpLZmCQ7Z25REdJyMctz2uECNgRTsWcT2nH8dD3awDRYYeJnLwWJv9Dn3hg21JdGxaHxgHThuxuvoJVgP",
+          "ts": 1796370913,
+          "kind": "sell",
+          "volume_usd": 0.7851000110288127,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2wNZiaj7dNXDR4LPxhq6bEz9pwi3erTvC3eAHWFiov3b8yVCqoMPowWhqZYfyeZMszmqTU982GFtwSytztgdKBz1",
+          "ts": 1796370913,
+          "kind": "sell",
+          "volume_usd": 4.448675129284591,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "j65eG74ivmWjEKzDusjvGBXFvkLzHm3Tx5tSsMSjWdgd6MdJcgoUd2FBTMifcuovQDShJPLMhiKAfjmfyDSFkff",
+          "ts": 1796370832,
+          "kind": "sell",
+          "volume_usd": 193.5284373440657,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "59BPTotoRJhGwxKJP9Pdb58apCv5Ywj3cC9EkwgScCkZCoAN5cYfzfbwPxtHpXgVkhmrkQeQbT9zacpEPEHByJzW",
+          "ts": 1796370665,
+          "kind": "sell",
+          "volume_usd": 34.31474425152067,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5qK2eeWCH2sjeTXfMZ6KBSxjce9CSar1Xk5ZunGGDjiDPr6NTk1ZTmQ2vZ5yTeRSNWit2mWFH9MyF4Q8xr8UWKmj",
+          "ts": 1796370661,
+          "kind": "sell",
+          "volume_usd": 40.36806911302612,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4Bkjc5neiRRHsfgDLfGbxY5T64kQYxR3QbxgTokwYHGbgZpS16zMDEsNDCtKTTFBJ2DqKaKzkjGevYu8SU8D6viY",
+          "ts": 1796370652,
+          "kind": "sell",
+          "volume_usd": 11.102734849162056,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5dCjBHEmQ2754g5TfxNEn2yHcpQ2uzwCAmWx6DaRCFbx1uu58PH1iCUNgAX9qYDJxqHUbBZJ1vXNzLZXQzwwbJsT",
+          "ts": 1796370652,
+          "kind": "sell",
+          "volume_usd": 12.09232834601614,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2YqrWVupkfZavDNFVP4bzurrV9SEBT59HiwrZTz9J7C6iw2gvWmEZ4smGaGb5uJLqeAkfGmxowQ8Raurfa2boBin",
+          "ts": 1796370652,
+          "kind": "sell",
+          "volume_usd": 7.83261108862546,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "SPekAE3ss1YPmZ75X9E1r9XC7JqK4QNTtj7bAo5WENNGbjELcY9B6UNFq96VvX92BjcMUBcKQt91QcZUPefYJBB",
+          "ts": 1796370650,
+          "kind": "sell",
+          "volume_usd": 13.986328683036351,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4WBNBdWKgW2L8BFycr6XuMqtPkca5AEkJPhxCqkTPMBMqCcL8pMdrZqHhbVeG2gjhTdSXeFpYtHdvLxH1fU4Ucs5",
+          "ts": 1796370647,
+          "kind": "sell",
+          "volume_usd": 10.150016388631805,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3GpQND2Byso8hQbyFgAxkDqofq6bUhACUpfCZFoYjRGFvTckDNyg8q6tAjBhosxFs2A9SxoJTCmCKNpF7XhVESdJ",
+          "ts": 1796370632,
+          "kind": "sell",
+          "volume_usd": 0.5359374014226561,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "auaH69ib26zbxZ9zbCdCcvU2gRjgcQ6nvAW5B8HpVaqJvWpKYGqjfuyVkndgc6jxhP1UufF65b1opmfh5n14sVG",
+          "ts": 1796370629,
+          "kind": "sell",
+          "volume_usd": 84.7518576744688,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3hdAsDjpJFR9j5DZHtXjuBD7gpqLs8ssTgcYzU3snLCZNAUshWyQakeWYM86dPRfccNApVpy2ndSMgjp3FgvXBpZ",
+          "ts": 1796370629,
+          "kind": "sell",
+          "volume_usd": 56.397885880597784,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2qBtoa9kgtCoKAYGL69cUKKt8XWfV6J8bSVtNSKatpNXhx2HnJj1nPgxKq71isXwixjR8QbhbbPe8X1NjxNnqexo",
+          "ts": 1796370629,
+          "kind": "sell",
+          "volume_usd": 65.88519959863035,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4y8fHqczWnD79qv3m3miFo37a1nMUkUx5UThUeiUmSBs3KJi5CA8jWDc3PXv8wZ8VhvvwAkxKeZxCf3ZFqumfbYA",
+          "ts": 1796370626,
+          "kind": "sell",
+          "volume_usd": 148.92688705432434,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "JtkwSmrNimEQvZvsaKTXtp91Sjsi9fiD1LbonUhCAYCuANWYENnyHYEv2QkJjMX7qLnsMfmUPvvMZKbCF5N53Qa",
+          "ts": 1796370625,
+          "kind": "sell",
+          "volume_usd": 34.178307718652164,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "wHEntxU6QLYwVFDM9kh6jRddAUdM7faWUEFzNHAHf4Ewv2cMx3LPfRJcZP5FwK55QMBzxowyt3iQ24ZxczVyH2f",
+          "ts": 1796370622,
+          "kind": "sell",
+          "volume_usd": 0.09435771359029406,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4TnVRsQxV9pMCKJNqBTa5nuN6FDPdk2Rraq8BR7nhZHBH12yVy2wNfpiixCkvnYYG9iGdky1brQooUXVZfgqDtr9",
+          "ts": 1796370622,
+          "kind": "sell",
+          "volume_usd": 18.066900227670597,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2fcRK9tsB1GTRAW35dpvLrCxUN2QECDybadc4ZAsW7EHcSStWMCiS6L1bNTuWYcDpi4H4V1Ph65e9SN9bCztdWk3",
+          "ts": 1796370621,
+          "kind": "sell",
+          "volume_usd": 100.963005221403,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "55PFbxyMpq9aM69rM2bKe3T5Ee34o9bPr7Nh5xfbMJtEnbeq6Mie6zkb9LD598F81XqokoA73Hbwu84MEBgjMGkM",
+          "ts": 1796370619,
+          "kind": "sell",
+          "volume_usd": 33.70236643419295,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2gmxkFAAxuf1R4uCyCvpg9brrvwb51pDJ9fyeikvhobeCZDxDRu3uWGNxGZCosP6uz47desPBnqLazenFKfnbFjq",
+          "ts": 1796370612,
+          "kind": "sell",
+          "volume_usd": 133.5055122407899,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5ZfgvfLxEfS5qYvEfML5KNEn2amHXgHbWRanPur26xVuisDfDGwE263qjyw7xADkfkNTNDhTMbsiHrwFjhj9wAW3",
+          "ts": 1796370611,
+          "kind": "sell",
+          "volume_usd": 91.18156932533181,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "21FwR6xZzqTdgk46KXX76GKo4Fyy8bqu8Wnf8aFpctKhkRJLuUp1GjEUM7Nw2w1ZU7S3aThJVkagTv7zHByTxWhk",
+          "ts": 1796370608,
+          "kind": "sell",
+          "volume_usd": 26.162217353309053,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4hcwjM3jo4ftTcY1ErzEnUUe1z7oku7dQ1LkHUJAd8MdiEuwd3k11kJPKc6NU2grNUBA7tSWtn1fenb6MHzKT1UT",
+          "ts": 1796370599,
+          "kind": "sell",
+          "volume_usd": 46.20284116251431,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3jDyMQw2tUh946E6TEx2KGTD7bck1HXLgAy8XpbiVXZEztp3dfj1D2QWGDDM7e5U3sgPdqQXYSxB4SDpUPoYzFVZ",
+          "ts": 1796370554,
+          "kind": "sell",
+          "volume_usd": 6.061273969622209,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2MUEJryGWT4sr4pajTjcxcAcx5G5tQC2z9pCKjsLe55oxYSN2fKrgceUj1c5Tr7g78ywY3Bmgeu15akQvMEC7yDj",
+          "ts": 1796370554,
+          "kind": "sell",
+          "volume_usd": 71.42675668849355,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3dXNB6Aa1dFBHsmbLWwW4s9RXrr1gpaMomnZmHQBLngXW2VG5zJee6u4tyFZSuVeXBAWdaNunJ9Rq54F4q79AHab",
+          "ts": 1796370537,
+          "kind": "sell",
+          "volume_usd": 12.561623233485115,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2kSC9uV6VhhaemZDHBYdJuaR2TBQmTsAmf7TkoWUfp7ci8pCPAfeKef43kKSLMtuH5Z4N5mtrjhgjRNcpGFZ6krY",
+          "ts": 1796370501,
+          "kind": "buy",
+          "volume_usd": 3.2916546622246488,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5dM2yaQ6BLcWR6GdZRSJo4Nz9sfAzFfGah7zt82pD37wZ1jqwytjKKwVPjo2QwpRVe8CetmWTNFuCFPvZVpNmbCn",
+          "ts": 1796370500,
+          "kind": "buy",
+          "volume_usd": 3.357941071244028,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "33NqQzAZdbDnrEumA8f9MxSa7ey2EEeeUKzvgyQbMQnYvsGJQkq3eFtQpj7pghJvi3rpGt4x7nQLLJpebZQATQtz",
+          "ts": 1796370500,
+          "kind": "buy",
+          "volume_usd": 3.291458092352757,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "64zPVmW29fqcRwiDzGD4Ejq3dnfoQTaTUDzZEQCWwoqdopuZcyqkiUPNE2cyM19SfRxauwM94KkCxpUEzBcYvZwu",
+          "ts": 1796370499,
+          "kind": "buy",
+          "volume_usd": 3.3582011922208044,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4s13WPPDTqvRWj5c7PSyxMfiKvHU8zF4EAgHNU1tijsXUrQ2JuN9STywWPJMRpr2CX7X5VwgQtnhP1gRb8wHYAiX",
+          "ts": 1796370461,
+          "kind": "buy",
+          "volume_usd": 67.14347655246671,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2EuyeSLo38zBVC1kiAzeNDhWHfPmQDF7dskig4aAsQB3dYfZCLKh6GsZzNXYgtpWwwNxPfnLQF18rLeuaiWdJ8hr",
+          "ts": 1796369725,
+          "kind": "buy",
+          "volume_usd": 20.489342858650982,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "X8hph47fKdk5khxbsifM3tebJ777JxHwgPV5zWH7wDkvKB5YCXd3iZDCv5neE77TNvC6JgYSuPJMpN3YrS2Z7pN",
+          "ts": 1796369546,
+          "kind": "sell",
+          "volume_usd": 46.55710742824469,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4fNErahMTRMwdKGyXCYsQNQRHaCxxnEcqFAY2FD3Win84GDq6EsJouFcAAacqtsNPt3AfpJELnDGcq8kZ7yxgufK",
+          "ts": 1796369546,
+          "kind": "sell",
+          "volume_usd": 5.596218422476741,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3tCqwbmnFrT7XCZFtsRFnV2PYQYD8rtcwBskAyRKg8snf1yghyjp5zTejLhzUpDHNYe5TsVTKF6721eyMS4vEb4L",
+          "ts": 1796369546,
+          "kind": "sell",
+          "volume_usd": 1.2152134352341541,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2XuoRxrLBADMwRPViPHPfsy7J3T6An1kyRuTVYgJhVxgpPz6yYi2TnwcJM8LMnP9nMrkhM5R5E7XWt79AQZndhfU",
+          "ts": 1796369546,
+          "kind": "sell",
+          "volume_usd": 1.2209627276469401,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2kBbRXdvqdVAXwVrFLyGrk2dXR3WvJ1AHfoa7c1Pgc6a8g6UYgypi1PxDua9y6sHy7NB4drd8wKM4ujbcxz6jNdj",
+          "ts": 1796369546,
+          "kind": "sell",
+          "volume_usd": 75.96619568673523,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2AHdkWZFsmRNceunQ6Q6yjEEBGjfXwbyUJkzhYJJdDxTjzB3Ws1meqj5TgJTJrvvJSMCAoqDM4bNZGQ9uLV3kHCs",
+          "ts": 1796369546,
+          "kind": "sell",
+          "volume_usd": 14.288250453714868,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4X739ZA57uuGTcwa4Fc4wsTrtDBjcWrymXwNpmxZ8Daqy3u2nqGieckyChxJGecd3PjxA6k4d1wPwDhzSRpHsfXw",
+          "ts": 1796369541,
+          "kind": "sell",
+          "volume_usd": 36.433317549974056,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5HRyNUUAKum6ScDinukGxn5ZtPNDoJ6EUW78GV4JdQhhHCcfJf1P1i3fsZ1gu2yiPXgpDi7zkE7ehMYbEiL2EhS5",
+          "ts": 1796368215,
+          "kind": "buy",
+          "volume_usd": 190.11296767531218,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "R8wYopAjrKAra35N5jrQau45vRWmHSYWuRETyU4xp5boYepdaPeKcfDZHA8dsgRxawRAKiHjmyKjG9fAHJs21f5",
+          "ts": 1796368215,
+          "kind": "buy",
+          "volume_usd": 263.264286362958,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4NxBvCjgi3UbMn2m2FBmS16hRdX2zX3HQ9Yzu1BhhnYEyvbbTW9a7ktWW3Q6dw9zbAioEi9APZUFdWwcvUTFppas",
+          "ts": 1796368214,
+          "kind": "buy",
+          "volume_usd": 325.4985833582042,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4mWKmPJivdMdZhdcUacryWvCGkLhskktvVBagzUUof84dteX648pAAv4jvNKxPEJfexeDdzhUMD5UVsMbLg6s5ha",
+          "ts": 1796368214,
+          "kind": "buy",
+          "volume_usd": 131.65362910796216,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2auo7edJGGgkzFzdQWEB4MAXPonLzStk5Rv1hUXdj939bpLyv77LCBJpkcS8tkjR4Jx2GvjcRX2t9XtCeWZTzQRT",
+          "ts": 1796368213,
+          "kind": "buy",
+          "volume_usd": 197.4905481925345,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5MWPzQNHLqB3bix7UADdcNHxdCHpCLbdHjprHq2yAqq4eN2ewZPf81K7gcjqkt8n6XdXWJ34t6XbRYaLpTQjBfPY",
+          "ts": 1796368213,
+          "kind": "buy",
+          "volume_usd": 35.25645142368632,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "23FmkLgiqfCunwcdx8HUSspHppTNRTom1wDH8sXz9tDeymXyV2N16wkJLadKSG6Bbfeo6Met7bYtuDawRZaUA8nb",
+          "ts": 1796368030,
+          "kind": "buy",
+          "volume_usd": 48.508389948883234,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "66mnSvSXG4u2nVW6PbbtBkhuRDgnKWb6tZf4iGzzhyx5HdKA3PmAXBP9xpwvKCYYt3sAXEzsJZNTnPYXXP4uB2HD",
+          "ts": 1796368029,
+          "kind": "buy",
+          "volume_usd": 261.7018787184167,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2skQd77N1GNeZYyDqoyz4HZYsZQPgBvrDyEkqRmXvZmpjqg9QktRxZFn929gMCW4aWBYttZA8y9DvQAv58pagxqj",
+          "ts": 1796368029,
+          "kind": "buy",
+          "volume_usd": 86.90689334626597,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5oeiinV67H4LFFrJgtjZV7z9fUoCjBR3ceMkaHt61LFNUUxukxXninfxstTZuJNro7t7XzQmhHm4SwGsrV9RvAGW",
+          "ts": 1796368028,
+          "kind": "buy",
+          "volume_usd": 306.39202605939516,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3CimQawCQA12wXPm8gB4yBcPtQ1kHraxP2i6hLvBzxV6aqT9Z7FvSGyDgsoJz4iNt83ZsgChtUXYNjqHKRc72z3h",
+          "ts": 1796368027,
+          "kind": "buy",
+          "volume_usd": 149.52785534025753,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3ZxSVaFVhtAmyKTkGCZDPDjccete1yRDq3ZL1bjpe8nZejdkzT4Dyp8yBozAHiNVQqmGAd6GvEijWqw2gsn6PXgL",
+          "ts": 1796368018,
+          "kind": "buy",
+          "volume_usd": 66.26473216649805,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2i9VKaWfjMBAKdAEFc9yX8eFSSvFZtg2exZAYpPscLCgCG9sUBEAXSwQ4ptUnSkMYCsXJUZ2ZUHMQ3Qm1hoj8uAw",
+          "ts": 1796368017,
+          "kind": "buy",
+          "volume_usd": 93.11334526635787,
+          "is_anomalous": false
+        }
+      ]
+    },
+    {
+      "pool_address": "7a8xxAJBELDo6P9dikSYctdw6ce8F4mWr3ahcAD8Ao49",
+      "pair_name": "STONK / SPYx",
+      "desk_role": "Indirect Quote-Side Market ($STONK/SPYx)",
+      "reserve_usd": 916547.7252,
+      "volume_24h_usd": 657716.432634779,
+      "base_price_usd": 0.05240742670102705,
+      "cg_base_mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "cg_quote_mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+      "rpc_verification": {
+        "found": true,
+        "program_owner": "CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK",
+        "program_label": "raydium_clmm",
+        "program_supported": true,
+        "mint_0": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+        "mint_1": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+        "data_len": 1544,
+        "rpc_slot": 477298492
+      },
+      "ohlcv_1s_count": 25,
+      "latest_candle_ts": 1796370858,
+      "trades": [
+        {
+          "tx_hash": "5LGrqcGyugZ86kJanruKvmHuc48jnW54zARmw8KsXtC8VAe2nmt4FgNVYCi6wEzj4g51WU3D2bi9kDZnti5r9XZ4",
+          "ts": 1796370858,
+          "kind": "sell",
+          "volume_usd": 55.82471186103216,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "j65eG74ivmWjEKzDusjvGBXFvkLzHm3Tx5tSsMSjWdgd6MdJcgoUd2FBTMifcuovQDShJPLMhiKAfjmfyDSFkff",
+          "ts": 1796370832,
+          "kind": "sell",
+          "volume_usd": 193.5284373440657,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5jVLY3AbMXFgeBp5oH2enujvfwZJ4yRj5S9qGmZvZ3oqKEvTQsnuVuXYdGHfZdnGJfKKMumkqWbqDp8kYCjAEpUo",
+          "ts": 1796370830,
+          "kind": "sell",
+          "volume_usd": 22.885286542521854,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "52SVsrJqwjG7uvWiDaYtjg5UoAcrVJiXagbDDukfeNPixUQHQhMDbKeD1Gob3DK1GD7oEYJyuAu3UDLW12k2xsUW",
+          "ts": 1796370795,
+          "kind": "sell",
+          "volume_usd": 14.678623912365316,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2YzejeEvNaTRa94exbsJw1zkgw17jmYpfg1hBhobKUkgCE7XRii5WBCZrB9LFevtA4MTXkiawRa8nZhD4Lrx7jSz",
+          "ts": 1796370793,
+          "kind": "sell",
+          "volume_usd": 120.16668723607393,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3z1CnX1PwMZqEfVA3HgVPgQ5QH5yMYZWhFiPCA9Z2z9FxjLEqxJrLrcEhf9hobivujB3fPc3BvjrogsConJrHNMR",
+          "ts": 1796370792,
+          "kind": "sell",
+          "volume_usd": 8.022475599891033,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5Z9LV8BWqVRx8Va4vioLz1f3oxvFLqpnUPesWPrCYA6ZfE3GcTQdrRsctDGrXxnAH4oJgKfxzajR42KcTaK8gBRh",
+          "ts": 1796370788,
+          "kind": "sell",
+          "volume_usd": 44.38921735279225,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "54JsduKqv5EDYAWES1xUMVbj1eiyzvYsXzKiyF2bYvAFYQ7Xxf4MVQnZbRkMMEKVKHXkCuTN7rdLMSEaiE55LvAF",
+          "ts": 1796370787,
+          "kind": "sell",
+          "volume_usd": 22.075380088517402,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4HcYp6DsuiB9ZpMxNFmKRbbk2VbaHhsWKcfzSGyQXi31UBQkZEPGtPBYAHoG4CjzfNvy1NS15MnmAjmZsdBzoRWJ",
+          "ts": 1796370787,
+          "kind": "sell",
+          "volume_usd": 29.4367138667725,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5WR6zFzGmAeyxnz8eL8VsBjqpfGiXATUthf8B9ToQ276DMmoh2ME3PcReSjiYkQ9fP7NepJzVFvUV4m83c7JkZnB",
+          "ts": 1796370787,
+          "kind": "sell",
+          "volume_usd": 188.73414540388154,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5ft8aXpHktcwRCowFWjhDW4zFqZ3h21ZX67RXq7HRuRdrXbU6U4jXZxh3AXNdn8JK9Jevd3ysgAjjkgWJunGm5zQ",
+          "ts": 1796370787,
+          "kind": "sell",
+          "volume_usd": 7.7183921395530275,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "43gB157fgsnMvp5ac3Hh6kKiMeXjineroDQFwphtkc5UHrdTDCqRnkt2dQi6P7qPrzpDhiJRxodkoUa1wHEhAD2R",
+          "ts": 1796370787,
+          "kind": "sell",
+          "volume_usd": 60.32255736720231,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3rPTE17DFug84mHy7UtHCn9Q4po4ko3MTndaEyaGRVpiU9JY92FpXx2nTJiURD3j3Z8XeK2kixVfBg38kKFyv31y",
+          "ts": 1796370665,
+          "kind": "sell",
+          "volume_usd": 6.036049634267105,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "SPekAE3ss1YPmZ75X9E1r9XC7JqK4QNTtj7bAo5WENNGbjELcY9B6UNFq96VvX92BjcMUBcKQt91QcZUPefYJBB",
+          "ts": 1796370650,
+          "kind": "sell",
+          "volume_usd": 13.98632868303635,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2VSYRZ8xcNWPS3L4eazACWWZ3mkj3nBnMN5PFyrmDxAa92a97FBsw2RTYvmw19egxL782YbNjvxAp1VHPzZPaCWg",
+          "ts": 1796370582,
+          "kind": "sell",
+          "volume_usd": 1783.854752912035,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5iLdehBvtBgqqR1KuTspkLe7CzswGBygd5Duzz2a4V3WvLXUjFHwf2aBwCPtivuyvCazbfTTpDnVAGmm9pfUwmvu",
+          "ts": 1796370567,
+          "kind": "sell",
+          "volume_usd": 52.92912986812053,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "DnBShFKKCgEG34jAEGTBaM4hhvVW1dGY2PbQ3L7TFjjG5UyqYFeVQv7P9KTCg4Bd3N5dQNWEbUeFHA1YoYXpaN8",
+          "ts": 1796370567,
+          "kind": "sell",
+          "volume_usd": 111.6887258022985,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5mp9n7AdTjWkZ5MmQPzPV98kixkapdQmdccJvvdxF3vCdGECxtB8JqZnwLhGP7vfesgctv4xZ4pexGwreUT4FcKm",
+          "ts": 1796370562,
+          "kind": "sell",
+          "volume_usd": 65.25455282766355,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2YgR1dtuVg82knx9SxQn2kJijeW7s3uNf5F5qWFdxEzDBP5U7LGXRzEPY2p57VD5GvPvzn6v91PZg6VFznJHFvP8",
+          "ts": 1796370554,
+          "kind": "sell",
+          "volume_usd": 111.63456492000618,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2deW4kgZwBu1KdArMVM4gUp4aCfLGjvs5q6dKvgRjERk9KzzTHwoEER74cuqWhZUtC951LXGbBpWr1u3oaKVtCre",
+          "ts": 1796370550,
+          "kind": "sell",
+          "volume_usd": 7.0566539855317965,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3dXNB6Aa1dFBHsmbLWwW4s9RXrr1gpaMomnZmHQBLngXW2VG5zJee6u4tyFZSuVeXBAWdaNunJ9Rq54F4q79AHab",
+          "ts": 1796370537,
+          "kind": "sell",
+          "volume_usd": 12.561623233485118,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2NMtkhbJ3nMT4ALmpfNu6XesvHHXD6ZEe1B5tPYRhk94nupjW5BBxB1q7CfoMGzN1L5sSFiz2VYCtAzWASHibTyH",
+          "ts": 1796370518,
+          "kind": "sell",
+          "volume_usd": 13.438725436497005,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2TNS46PqGmfRMcKDV4VNHrRgjcDocveqEJX18h2E6yU3zdQ3VReJZSwrgvPmUrRTi8sDhVxZnqs3BRCpB5GWqt1d",
+          "ts": 1796370518,
+          "kind": "sell",
+          "volume_usd": 14.195898255914571,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2eMdnWbmFXFBab1fCAiPqmDZ8yZWSAmJfYMnGJZGscsFe3Hp8gz4Z5YbJ17k8tsytXnhZqMyvyzQHF6TDnrUPmDR",
+          "ts": 1796370504,
+          "kind": "sell",
+          "volume_usd": 14.206394320847872,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "55cWcr1EwTrjfmSbtPjYNNhQWrLZTzWpbamhYDthEtm6AA77wRBDzDPYmoMYH5rDpS3Sd5gJyvpHcrtPhDDFpeU6",
+          "ts": 1796370298,
+          "kind": "sell",
+          "volume_usd": 17.174812774898395,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "eaRGYTbv8JpeYk7rTuzKybyiQygNRinbeehsZZzm8KwYS9hMJ2nX6auoGTBZXsEtudMuxz3FpkmUJxbdcEK8oC2",
+          "ts": 1796370291,
+          "kind": "sell",
+          "volume_usd": 13.081909992522295,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "bU5K7Qd46EZHCwJUXh8DwDovQzXzqafWcwYmu1m98JKe2d2aLf8VNKP5uYATAPjqd15xDgaZ4wFe1MpSzU9DJWE",
+          "ts": 1796370291,
+          "kind": "sell",
+          "volume_usd": 188.16816408492588,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4Gd4aY2enW7XsJbKJkqvtFEJ9pUJsxHvUcGEoMSxnFknL3QyeByze2SDc91sUyK8inC4NG5n8b89zTtUxA63TGNZ",
+          "ts": 1796370291,
+          "kind": "sell",
+          "volume_usd": 108.2619477880561,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "X8hph47fKdk5khxbsifM3tebJ777JxHwgPV5zWH7wDkvKB5YCXd3iZDCv5neE77TNvC6JgYSuPJMpN3YrS2Z7pN",
+          "ts": 1796369546,
+          "kind": "sell",
+          "volume_usd": 46.557107428244684,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4fNErahMTRMwdKGyXCYsQNQRHaCxxnEcqFAY2FD3Win84GDq6EsJouFcAAacqtsNPt3AfpJELnDGcq8kZ7yxgufK",
+          "ts": 1796369546,
+          "kind": "sell",
+          "volume_usd": 5.59621842247674,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3tCqwbmnFrT7XCZFtsRFnV2PYQYD8rtcwBskAyRKg8snf1yghyjp5zTejLhzUpDHNYe5TsVTKF6721eyMS4vEb4L",
+          "ts": 1796369546,
+          "kind": "sell",
+          "volume_usd": 1.2152134352341541,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2XuoRxrLBADMwRPViPHPfsy7J3T6An1kyRuTVYgJhVxgpPz6yYi2TnwcJM8LMnP9nMrkhM5R5E7XWt79AQZndhfU",
+          "ts": 1796369546,
+          "kind": "sell",
+          "volume_usd": 1.2209627276469401,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2kBbRXdvqdVAXwVrFLyGrk2dXR3WvJ1AHfoa7c1Pgc6a8g6UYgypi1PxDua9y6sHy7NB4drd8wKM4ujbcxz6jNdj",
+          "ts": 1796369546,
+          "kind": "sell",
+          "volume_usd": 75.96619568673523,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2AHdkWZFsmRNceunQ6Q6yjEEBGjfXwbyUJkzhYJJdDxTjzB3Ws1meqj5TgJTJrvvJSMCAoqDM4bNZGQ9uLV3kHCs",
+          "ts": 1796369546,
+          "kind": "sell",
+          "volume_usd": 14.28825045371487,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4X739ZA57uuGTcwa4Fc4wsTrtDBjcWrymXwNpmxZ8Daqy3u2nqGieckyChxJGecd3PjxA6k4d1wPwDhzSRpHsfXw",
+          "ts": 1796369541,
+          "kind": "sell",
+          "volume_usd": 36.43331754997405,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2uhEoQEbrmscvNyDoyuT4naMLrWCDS7FKoWNtZqNmkoavcrbNCELYw4R1rKL5mfwtMuySRDbS9YbZSYpGccCDzBF",
+          "ts": 1796369025,
+          "kind": "sell",
+          "volume_usd": 41.41536301225678,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5e1xdnrmnKAYijwc898DZFPaLrhvekb2pc9RTjNyY3W1cSbGJEgEdzSghYPjtebVu2jsfXRJW2okF9s3bErKRh3w",
+          "ts": 1796369024,
+          "kind": "sell",
+          "volume_usd": 120.21461115068213,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "55EVsHFvNDhHpsCSv8FRXFC9KLKCbq3hvHHpQVjpBwEPdVAXirZP2SBeRWMH594w24sLAt7jN4ER7ncMHPLcuapA",
+          "ts": 1796368951,
+          "kind": "sell",
+          "volume_usd": 72.04433148704011,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5ZxasUhMNVPw5x19WkNc9JAuFxuGVaD4UNDe1wUbWeg7c4ZvnWQXMqH2a1yHjDxvnwZUhn5hSxNRt6DxansK9w5k",
+          "ts": 1796368949,
+          "kind": "sell",
+          "volume_usd": 50.07243005147926,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3ds3zXCD7sGM9AXPpudm7kcEvPe4PW1N8YpYKU3stDpWY17tQX67shiH6nvA9PaGbpGd8jyRa5sMAi2ueXqG3RBg",
+          "ts": 1796368924,
+          "kind": "sell",
+          "volume_usd": 114.04025941106956,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4wytTBy9Gkp75wkyB6KFXmARJvKWaqnh9tBA4SpWH61zgVNFNGMETa8yNdcWWkhsKCfWQxh56eddgceR3j6nKHxJ",
+          "ts": 1796368922,
+          "kind": "sell",
+          "volume_usd": 8.18824667748493,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2X6TtirUeuJwRQQrgGdQLfngMEf8dz7Anp1QCuWVHKxkQFAKGegvNjk9DeSu6HHh1rzaSFgLjHFg3CGXfvN8Xnn3",
+          "ts": 1796368915,
+          "kind": "sell",
+          "volume_usd": 30.851119828599785,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4oCZzfbf7iZ8NYAgMi2QeE9H4GQmR5U7y84wn5vnRbF7r5W5GfoJnX77XiNisd6iLtPLeUzzLTGNMyDD51dxNusf",
+          "ts": 1796368890,
+          "kind": "sell",
+          "volume_usd": 53.229851320541854,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5aUbRzrNDLHBKeK2Vqmbcu7QPWyAkByPqhSTeHBKVPdQ3xFNeFcYUnaeMoQdNhkxd78xSptP9gYqzZADpWmrgbpm",
+          "ts": 1796368889,
+          "kind": "sell",
+          "volume_usd": 94.6202430763815,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4FcmwKXyonJESdcLHs9YCjA1C6kNDi4BGxoXvsuSr3ZjPtbkVFmTDkM7CZFfptojkpGnhfzSMXoVx5uwm5Nc5Jav",
+          "ts": 1796368888,
+          "kind": "sell",
+          "volume_usd": 107.56757455377122,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4J1rAbT8RoNeyeUCGkze5q8JE67LM8sL2W6WLNcs35FdkVT21U8sFXv77Qa9dsBXa6G9BjRX9k6oub3B3UeqwWGy",
+          "ts": 1796368877,
+          "kind": "sell",
+          "volume_usd": 29.948156430243024,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3AB67dZCHfxMbaA5Y2xDynGpDM8KoULnDDAFbEZ55VmGHjkdZ7WrZubB9EAQHXbCzCVpB2WHcFBesxEAbqVfdsC9",
+          "ts": 1796368877,
+          "kind": "sell",
+          "volume_usd": 2072.166500392635,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "54gwpx6LjtMtdFG1KmR276XKQoPmrDYNPfU8o8CD3gKN4sCngFMvXUGMT4FUZhftH7oUwrDTjkiK6byHVi5Sn6EA",
+          "ts": 1796368715,
+          "kind": "sell",
+          "volume_usd": 648.0282536960387,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5JbzWYxstRnWySbYHCKx6HNWV8RFKDvMwuWUrtzH5zpJHeDEVQM8rY4DJwp6EYftteKPqipTS8G2mQGuLY2RZr4T",
+          "ts": 1796368705,
+          "kind": "sell",
+          "volume_usd": 37.385705600623545,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4MKmDDBSByP3jVFXfQBom261T5YDSN13C8BqYrDTYHXc1BFxzc6pL4nf64wRD8PizvMKFnmrYQDZvD3U46ouVX3u",
+          "ts": 1796368701,
+          "kind": "sell",
+          "volume_usd": 36.67861172798671,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3Um9Z5Xq6CyEEjoLi6nANWEnVRF16zs2njrkTBdoLUMTANoaC2gvqMGx9ZAiBCniECRaPmcDNFXUiM7Qd3wkCixY",
+          "ts": 1796368689,
+          "kind": "sell",
+          "volume_usd": 12.632073699482143,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4DwL4eZ3TgvZrZ5QL8BfErYKHqiM3cNBgjrLEGfod7TqxAY2DCmirjT4B3YCsdaGXhGztkQSotXYi3btfiexpJRB",
+          "ts": 1796368671,
+          "kind": "sell",
+          "volume_usd": 99.04554036855185,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5xySqr27N5Eg99cRs5c9rWUqwfDV13N1VXxNkZa2tRLa3NzYUsTVFhcr4D7eL8STqUBk6EP5tSyVi3da6RB7REs5",
+          "ts": 1796368670,
+          "kind": "sell",
+          "volume_usd": 48.70615719497293,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3FzzVagXhxTdQcCNfuDHuEPH4TNudJM7d3o1ajEyKt1EtrN5t3cGfz75Yhd7NaGhs9kZ8DqKtV2xxfLeCagB4Uv2",
+          "ts": 1796368670,
+          "kind": "sell",
+          "volume_usd": 44.035874471307416,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5dQ1Vg2HFstuy2KSFJEo4YcCx3i2rfZ9JdvZ51fE2w21wBYxaSpTp6gVUrxx3H9cGFptJH7rfESXKKvo8fAyt3H4",
+          "ts": 1796368669,
+          "kind": "sell",
+          "volume_usd": 23.154161085090852,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "25oKrH3qXYM78MHcni3raSdhWW6zgjFZwNiymGBytSyLCrt8jpFcTr7viVqiuDmty8WQHPT6zvg57P9YgGjpdZa3",
+          "ts": 1796368669,
+          "kind": "sell",
+          "volume_usd": 596.0083881253723,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "LGNtwMdnm2hKg4fmTwrZ79eJ1aC6KPe5pSPjyBSFF3f4k7iqprfUW26CXXEtgpQdEUvRx6sLR6i6EqbV2mBJn8U",
+          "ts": 1796368669,
+          "kind": "sell",
+          "volume_usd": 654.8820347324589,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5qmPGQoi3hRg4ytodiPBEFgAZrozdx223Upojne8VRcrB7RDssfZEDFQWNPQCAYxSzae5i4sh4q8RuWv6uh3mfmz",
+          "ts": 1796368669,
+          "kind": "sell",
+          "volume_usd": 13.817223843945223,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4VkeAvWCkuPei1wHJ6V2ezrEsj4i35tH4t9UoeYJGBck7Ke5hwcz8Bc2HXZgm7tYK1E35HobCetEoprJ5qbSHGGq",
+          "ts": 1796368669,
+          "kind": "sell",
+          "volume_usd": 10.516159785339145,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2uiRPzJWo44QVQksnV6VXFwzmtSCDbWKeeGPsvPnXzUNWNrYyhDarLkNJkpsHnWrdDhhSKGDdMWGB7rEWpGV21GX",
+          "ts": 1796368669,
+          "kind": "sell",
+          "volume_usd": 285.5575709263307,
+          "is_anomalous": false
+        }
+      ]
+    },
+    {
+      "pool_address": "6ULhXcGMA1azMPX3iTC7Vw6UsC4nsXRDd3dPQeAVxTQe",
+      "pair_name": "FSD / TSLAx",
+      "desk_role": "Unsupported DEX Program Check (PumpSwap)",
+      "reserve_usd": 8813.4224,
+      "volume_24h_usd": 91205.8665831943,
+      "base_price_usd": 1.619054237236358e-05,
+      "cg_base_mint": "Ab7qr3b7pTrwYGpfYFQTp149Y5wTButKCmJxNxjtpump",
+      "cg_quote_mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+      "rpc_verification": {
+        "found": true,
+        "program_owner": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+        "program_label": "unsupported_program",
+        "program_supported": false,
+        "mint_0": null,
+        "mint_1": null,
+        "data_len": 301,
+        "rpc_slot": 477298492
+      },
+      "ohlcv_1s_count": 25,
+      "latest_candle_ts": 1796371009,
+      "trades": [
+        {
+          "tx_hash": "5PnqPsnNSGivLgLhDX6wxUYm9w8C55YurXJKa8VfrYXYDiDuerPdbtsDFGgbff77U5PrnDb4e6Zkf2oBuaZthvXT",
+          "ts": 1796371024,
+          "kind": "buy",
+          "volume_usd": 16.717532834421938,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3gABYNa2CiZGJbB52B8oGV2pMU9b8j1HLoB52xinoapYYw1uoyQE1SoGJrtCYTK6B6BjsaBvWs84R89zdP4qVrZZ",
+          "ts": 1796371009,
+          "kind": "buy",
+          "volume_usd": 132.19284245774267,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4pXdBUkrhv1noFvVNzkEjw5VqjwzfbCyaUw8qigvRRqmrQaRgPvyLP3D7Zz8UEmE68q7zxhGh69GzukbDFSNthcB",
+          "ts": 1796370994,
+          "kind": "buy",
+          "volume_usd": 4.795323456701609,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3ziLWeoo2MqYG9eavUVZ6jtQrvgGpq6ppqQxeK9hhJ4ZRDEWVd3caaRK2shncDmNGDYXx4ftZkCrXbqQHzeBCgSg",
+          "ts": 1796370988,
+          "kind": "sell",
+          "volume_usd": 14.700570377585157,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2wS7h8sQDRVsTpououfYpJowpZK42p2sDGxt7VtYC9jQXXtx6MGaYSe22eQRkTguiQ3E9SUVovXJBc5meXtMCqwn",
+          "ts": 1796370966,
+          "kind": "buy",
+          "volume_usd": 26.282857566188902,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5UvTRWQwT3V6e3Ka6AL8RbMnMMDZ2vUU8DiYesaDvQwncV9mePNu8QNpfnTNYFWm7yxjXosPfFPbTVt8V1sMtdeZ",
+          "ts": 1796370966,
+          "kind": "buy",
+          "volume_usd": 172.09065507388257,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2MZLWwZK4wpdu7Rsi4eYvJVVjaFA544rLAsD1yE2uRsVNqcQz8QJq67PGQnt1KgaR2TftrijaE3gqh3fMnKLybbQ",
+          "ts": 1796370960,
+          "kind": "buy",
+          "volume_usd": 0.9839812023472522,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "cwARsLHbiTzsjw3Xuy7d2rFyxdNfT3KF2q1rPjqmB1sPzRzom1Yr8sYhADp2p77Setkat9TRH33NLXbT4wPwJrz",
+          "ts": 1796370925,
+          "kind": "buy",
+          "volume_usd": 4.929838816654523,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4J9z4nBXqJSt7efsgy7WRqJYEAnDbvYCcHRkz9kP1ce5LuT1zqL8C6W3r4d5Ga8Xy12NKfu3XYNR3ZE7aVs2JEy5",
+          "ts": 1796370925,
+          "kind": "buy",
+          "volume_usd": 32.95597235007025,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3eavwtugoGHvqqJdszG8kgdsXwS7oTJU3mqz9htjzoo3Ab3zHFfPRj9nxaV6gQy6pk9T2sxxPz5dVUBU8QwuBPYW",
+          "ts": 1796370918,
+          "kind": "sell",
+          "volume_usd": 0.9976084874145009,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "NcthPhabimSnTWB5XanyPGxis5Cd5E5UZpbG26e87vVfetNgmed4FDTwCdndLGAXZyX6tuQGWt7cZs8eizBgpnZ",
+          "ts": 1796370914,
+          "kind": "buy",
+          "volume_usd": 5.887866599783876,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "51iRqMF9TVJxLdPUrW74dZXNrRVraQ4s3jVTfcGj3uD4s3mRH4q9Zgj15qtVSQpzHcNg5hTswFLGUWx5P55ouLDV",
+          "ts": 1796370900,
+          "kind": "buy",
+          "volume_usd": 40.48392653007816,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3T3XBKRbdzuKCZHFP58NqM5UXnBPB5642J8ebhJ5wjvN2o8FkY7bTcVZpNfHT3vWWKLgvhEMjJ5TDb57ZDcsVesg",
+          "ts": 1796370900,
+          "kind": "buy",
+          "volume_usd": 23.746354747561266,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3ejf33rCrUYippV67ixW6HsX5sjyEuGy1zwA4mGpztUFFfM13ng9rn1FVne61gGNx4zu471S6g6vNH5qoePcQ2zy",
+          "ts": 1796370900,
+          "kind": "buy",
+          "volume_usd": 49.22100889466327,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2vVeKXUwVpVtheYkTYBpbsFcD4jhGLyn8Jv2BGMX7dJ2yYU8EXocLsjinRFj9WqH5Aa3PfidkEKSTeC7Rw5FZhxN",
+          "ts": 1796370900,
+          "kind": "buy",
+          "volume_usd": 44.67466991404445,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "UnJ8DARCAYqqk2udXdjPM8hoYnSkS89EXge3WBvJ7HMz7v79wqwr2MBd1KoDiaGm2Xwb6X1b8KDBqw9TMm4tbRb",
+          "ts": 1796370898,
+          "kind": "buy",
+          "volume_usd": 14.567385505325555,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5e6d6Vgd3P1943teaJA65Zy13ruWSKN4HxdjXRzPMP6VPbwb4fieLDSeXnk6gVi2pkivvfoCUAkuY9bWXerBPJfU",
+          "ts": 1796370889,
+          "kind": "buy",
+          "volume_usd": 12.672505610718389,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "35BA6L6B83Nncm46VrkFHP8CMuC5pAnGSpV1YLtN4JFibEwXh1DUnUKkrAeB7xtqAB8P9wJHsHWjYUggCkBShDJh",
+          "ts": 1796370873,
+          "kind": "sell",
+          "volume_usd": 7.380094038414017,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "32W6vqamCHrqjt9bCBJaWcWsrjf2i8F7FMYeKwndSv8c6h91D5wXiZT44QU7h9xjirBX1t5ANx4ebChs9R33Gro5",
+          "ts": 1796370853,
+          "kind": "sell",
+          "volume_usd": 208.544114950844,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4MhNNysUcSP5G3BRskF2B9HxtM6U5nwmjarSr36WBvcbeXdveZBo2Djr8q5DqSca4ZX3BuXGnEPXtXtRuMM6H7Sr",
+          "ts": 1796370846,
+          "kind": "buy",
+          "volume_usd": 6.610010883112756,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "PNHfZW479sSmBNygN1hEmTcVV5npNJwfX2i4JgPz7RF4QzmV9Jpd88yojXDsaJXRsrc7Q2iF9Z53cxagMS8si4t",
+          "ts": 1796370811,
+          "kind": "buy",
+          "volume_usd": 7.245358024244064,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "KfoYvc9wHhiD5wnVF1QUTPDdRASETsqhdJSuEfL3xgQPvWP81DW88stt1mhDAQByyJQG27KXR9oUYnppi5UvmWN",
+          "ts": 1796370810,
+          "kind": "sell",
+          "volume_usd": 129.21209761369718,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3quPzvkSF5864P6gz2ZJ3PYsqybU5zSuBRXBBjeDwZ6hGGNTpXZ7tePTY4mhraMX2vyp96MGveZGqN3KejdKnEjF",
+          "ts": 1796370791,
+          "kind": "sell",
+          "volume_usd": 2.8273901588137256,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2cnoVjjxP5f2tKEaZB2XYwpbGSKFBDLPbzvcbp1GKoZJjYp9YTg87M1tGLjKz76qzRTcSsnSdFf5T3ifxg3fPoQH",
+          "ts": 1796370784,
+          "kind": "sell",
+          "volume_usd": 17.901364741747688,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5uuqrT6Dw1hozQfTX7WaVQjo2aZXVRKithgppKTjvGr9Q1QAZR7Km5fUKYj8GPsNKvSz1qQyGSNX7Bu8p6p9Z645",
+          "ts": 1796370774,
+          "kind": "sell",
+          "volume_usd": 120.50854106197207,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "57ZPZt732KtRcHde71R9cKj1oL811J8um55ZBCxcPQZkovdLDyQjbUBh5e7fke39hqyBti2nykGuKg4T1JHjRYqd",
+          "ts": 1796370774,
+          "kind": "sell",
+          "volume_usd": 44.78212448018067,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "EUryYM1sg9r33WqKqbSRyZAekoUKwiMGhoV7JEYsPor2sgA2p9eUqUWHZjMBnWFBoXyq6Bkr8TwqfzBwWTvimGy",
+          "ts": 1796370769,
+          "kind": "sell",
+          "volume_usd": 8.980629360430747,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4dPDqVvYkKtKR37gzoJGWwaxrxLqaeD5TBm57QZt7UybqiHo5spaK9M5rACwG4ASfsf5ykpVtbwSxkAiCARcDs6H",
+          "ts": 1796370765,
+          "kind": "buy",
+          "volume_usd": 0.9833887417537591,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3WdJoqW4s5S392QsGsQ732shZ1KYMg5Y8KcWQrX6MDNpniBLEpVrm9wVGbpDj9VjmHu2tKHV2Ay3MzXQrSF3P5eE",
+          "ts": 1796370750,
+          "kind": "buy",
+          "volume_usd": 0.9833970334346157,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5cjZ32s9j49rdHyQcsHyxDP9hnp5E4cF6SwynPouUhioMvqFnx7MDBi7xWkJJznFRqVLg3U89e4GyA9fdDGgnDxF",
+          "ts": 1796370674,
+          "kind": "buy",
+          "volume_usd": 6.591988793898811,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5VZGA1nJWHZx898xf6LjQq2LJEWFECnJFB5oZPWUtkL67DbgKT9WbmshueMimeXXaFDf6DJsqEf3KMFtbpxrdrBB",
+          "ts": 1796370664,
+          "kind": "buy",
+          "volume_usd": 0.10162638201994151,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5yJ6dvf65tyqzd7NrVGwBtzdWq4fTU1PUipMC8Kgebp9GYDZnqSDY5AUb9tYLTaDizXMifASPa7RmjcSCYfGFnCH",
+          "ts": 1796370635,
+          "kind": "buy",
+          "volume_usd": 0.6625785277064595,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5EUHCV6s7cKpPASmmgXzWF1KkgVVgkW5ynJ9JMQ9pQQLFWa8EirA5iYs9SXEFHUAKdjV6NiM6nQh4dEgwiPqDSCi",
+          "ts": 1796370631,
+          "kind": "sell",
+          "volume_usd": 1.1051381649771599,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "61utK3wj4bZfKZz6c6yfZi7sF8zzmypGhoJPr5Wu1Rcr3DtzsjuF5oUsA2QQ6YZ2TApLFgnUc9WALWtZnsA9VrCm",
+          "ts": 1796370608,
+          "kind": "sell",
+          "volume_usd": 1.9533797247341773,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "fDNanXHCNW83F18rjJRtzyruhZXfPQDVvSK1wmfn3Mr8qwgaaEStc6nrd1mAN2qsBDfhacubo3yDxCMp3TN3vS8",
+          "ts": 1796370593,
+          "kind": "buy",
+          "volume_usd": 16.134435837410514,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "EKxiyW99teVa3eYgzk7eErqYfTATQrjLskxnCKWzogZZinWp4o1X47J6pUPmeUJEAf3dnzmpZoxS7Et9pSYovma",
+          "ts": 1796370578,
+          "kind": "sell",
+          "volume_usd": 7.738932913819331,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "32B4L5ZVfNA5nGLRgJv8St9J5hwBTXQM8U2p9DhvmFqBCyMsK4ALPFByCqEJm9hkL7fHLenprJ1xG6mVs3WxP7S3",
+          "ts": 1796370508,
+          "kind": "buy",
+          "volume_usd": 0.05137424207517655,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2kP4mqEkJPjrY9HCdfmSLpVB68LDL9KMY8voG7T1R735ze61TVztZ3ic3uNtWB1ErtprPdCHpfqHdMAZPQx3u8WM",
+          "ts": 1796370475,
+          "kind": "sell",
+          "volume_usd": 16.289959556450814,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4uh3361Dw8fWJn5gcSGNuryeTaUiWvYNwY7S7a5krDkABcK3AJvPQ7V8bSHnDme4LTmJhg4t5pbLAnLwbeiJ5b8M",
+          "ts": 1796370339,
+          "kind": "sell",
+          "volume_usd": 12.358570714465477,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2m95nm1YfMNH6JgosbL9V59T9adVB5KgGY5EnRbyWx2zh8G9VNcLgisewRSdTSQ62Wy73FPCVUodkf6WVoKwxmKH",
+          "ts": 1796370222,
+          "kind": "sell",
+          "volume_usd": 0.759997402859072,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4XRLzsMhSpviFNsfhWDw7pkaAqYh9qWeazTo8xseVw9xo6xGGWPGGHDA8nbzX3ztVheUXp8H6s1jpRpvzdwv4k9k",
+          "ts": 1796370207,
+          "kind": "sell",
+          "volume_usd": 2.9616729567327122,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5Deb8198VkAHQ48zr2chVSV8riJ9hHJr49LqpWR18j8j4nVZcf2dUSpsCyTvWqmVFzt97Bv7tkrbwtPcP1Dhi27T",
+          "ts": 1796370202,
+          "kind": "buy",
+          "volume_usd": 2.9281034537274775,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2mV7C7DJyKUGmPHA6tZ1wwCJxhEJZo4kx9aRYtP1qKU1GujL59iceqYx4gfosrBBV9YcZDN7HKEG8UPBvkZDYkva",
+          "ts": 1796370194,
+          "kind": "buy",
+          "volume_usd": 24.265911111037187,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4J5GVKmR3rW5kr4FjhQ384Jve53FHeVuh9EYD11ekqGYmFCWXvxZsqyinpkUQycXbh2s5G4Zsr2585JbbUHDLbtu",
+          "ts": 1796370177,
+          "kind": "buy",
+          "volume_usd": 4.848824689681465,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3qPJnKPCFutKLnUXPhEwnb59FsyN2sJj2ccqiRGYk2hNiz4TjKVvzxPM3WQ8nwKfan7hkEbPJhbfc2H1aNM2Qfpc",
+          "ts": 1796370153,
+          "kind": "buy",
+          "volume_usd": 3.1963853236635686,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3yk8DDt7rHo67jMmtTE6SwLLteHib8LpUb7FGj7LF7j2eyhvWfqhg7embTzyPjQahPZz9XkCPyyQPy7tMxDj7Rpy",
+          "ts": 1796370143,
+          "kind": "sell",
+          "volume_usd": 53.136534481904555,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "26yLHZpnBe3UbPYLw1nq1roCn9Vu3ah9XcVP9XGLwDiz4yWJsyAhpWb9TYcz355GofuY5A2tAu4Y9XUZNt14fCTx",
+          "ts": 1796370143,
+          "kind": "sell",
+          "volume_usd": 41.23199822212823,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4CCbEfWLff1jm4XDsrZjg82cZrqrCKLwPJv43pbuXNmnDCeizCeJKKB6w8QmZ7HnUCUA9mxWxM9MhZ4PSZDXpy51",
+          "ts": 1796370085,
+          "kind": "sell",
+          "volume_usd": 53.2681216352973,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5Xzo78pS5KgE9w8YY7pqJKvjcRmmLhoA9uLLUf9hQgk5esrY4K8KHxjE4qib83spWA4JrxJ6ovQnP5teAmVRFBqM",
+          "ts": 1796370067,
+          "kind": "sell",
+          "volume_usd": 9.432799077146326,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4LRtTY9A2bAYkUBLABnACGGDmeJQFAXEZLz1QFAV9yonXfjzM29irJbpbdDetvuwwHBwuqZ9T5ASZg7oMPMEyKyz",
+          "ts": 1796370066,
+          "kind": "buy",
+          "volume_usd": 28.066212953562086,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "36RbezJ76FCAFGdPaD1Vst8V4SmkADbU7W2mcBsdZbKQjQab5gG6EXR9poy93wKgHtXUvYMZ7HXmExPu9K3EqsT6",
+          "ts": 1796370066,
+          "kind": "buy",
+          "volume_usd": 48.61339467885456,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3nFzvh6j7Bn1kzGkdaTxeUmXZDTuePEr4dj6Tg7YppmGDzxssFdMS1g6ni8DC1feqaatFLoAfBcQBPdtDZwFEwHk",
+          "ts": 1796370025,
+          "kind": "sell",
+          "volume_usd": 10.888329483894315,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4wznPTdjcUxNMcXJW6ZJRxMkRVof1LPVaQvisByygdgh3Lkb41zqvfxCkPC3FsyEASxVwKcXEfKgA46CK3oVBJPS",
+          "ts": 1796370010,
+          "kind": "buy",
+          "volume_usd": 2.9303981693156893,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3dZZLQ3eMdQmahuc2gbURL5tEPMuGp1J5vuqVEdgmKEHv8KabWWiWhW1kkGL8P3H9Go1Fh9yuANrzuxtDssJ9U1n",
+          "ts": 1796370006,
+          "kind": "sell",
+          "volume_usd": 8.140219636546385,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3dGruiR1GWzZTyuxx5MWb1J3cZq9pVw8GxtkupyQcrwuWjikB3PtjGsHJUeDjePrg93Emf7KC7ajKpYozRoTwj4Z",
+          "ts": 1796369995,
+          "kind": "buy",
+          "volume_usd": 6.631330128194037,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5nnWxEgmwtXib2vjb5U4LA5UF7EstnEQAXhUMENeLMfrx3xw7HhPbHT4G89kv3QtDy4XmH2rRQ1YNpfgmPSkSu5T",
+          "ts": 1796369986,
+          "kind": "sell",
+          "volume_usd": 27.395827369333702,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "k6FfmcdLDJMiDRNgoUbjJiXbcnKpJkeaWNu9MgrX1q6jP9QKPiVQ4f2hNMCmKVG7KPSRLY7oceA9bLDPrkKxn98",
+          "ts": 1796369986,
+          "kind": "buy",
+          "volume_usd": 20.09668252278512,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3DtMEN2QYbRZzAqXw2gVp8XprQS2YSdyrGhyVjfLCWwtF5zckLvoKtV7rcFdSQHZixR4RmouJ9M4SnNYXJhXrHTU",
+          "ts": 1796369982,
+          "kind": "buy",
+          "volume_usd": 5.942075002377909,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3QhKmfqLSMHna7L6B4MdTeFPSHK8gnuYjQ96nTmeZufGHPeDCBkoTQFUqbptJpJ63XAX6huTv1dr1BknoWuGTgHk",
+          "ts": 1796369979,
+          "kind": "buy",
+          "volume_usd": 4.85976810539795,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5nMhd8MnMHy656B4jE9j8Xe23oaonZtsBcytkeCWdGrPBJV1ZUUTBnVt9QoorGdUcz5d113BZsyxGLF1AtTksP9e",
+          "ts": 1796369964,
+          "kind": "buy",
+          "volume_usd": 61.40297103523509,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3mNex5tggPmbeQiZFneN1oj2nQLkVjN6ud47bR4ZJmxxuLbEZ5eE5x3AWWn5VnrYyvN77GrPck4BiS6UvxNsU7oC",
+          "ts": 1796369964,
+          "kind": "buy",
+          "volume_usd": 27.529176282400375,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5FRkVsk4yDjgH9HZckfjRZzmzHS9J1kMxpN16hE87TMYyYQ1irfRSEhPpzT8XLzV1RMYme25n8e4HPXBMNvfDcE",
+          "ts": 1796369960,
+          "kind": "sell",
+          "volume_usd": 8.60836097824573,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "67r3Yg9a9edk8bTBYGkvWjvQuyGUVVSaLuSCsZZdqFkZukHT77uWK5WQpvXjF1mSwGdQUFfrEVnwg5UrpW736ovg",
+          "ts": 1796369958,
+          "kind": "buy",
+          "volume_usd": 9.07038195041251,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2Hb2BdWqV792hgYFvv15LcWiK7XS4S5KWV8Zdy21UrzGcaANJUN8Ed7r2F72aWVekMMu56kTM76SxxfAgnkfxvP3",
+          "ts": 1796369957,
+          "kind": "sell",
+          "volume_usd": 25.337952974739398,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4tvKWXWyCgXoCZimsWMR9XnrSc6SPbvi5vqxAW3DPdkURHzrVpekLL1kND6trwFnjxBrJ5YkFTsumMxrviKvVab5",
+          "ts": 1796369951,
+          "kind": "buy",
+          "volume_usd": 1.1914468149999355,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2MrBaLSZRKyJVJ9LDMX8SMFes9Doh3j3QVvbMkAwxo5ni48oBFPYo2ndRvfckrMvgnp4g48bpNoDUpEjV3sNAcS2",
+          "ts": 1796369949,
+          "kind": "sell",
+          "volume_usd": 205.39234968877943,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4RfgQa1GGzbaZeLXk7NE468QUfTqH5T8sp9bjr6hgNErrg4p6KPSspwA5cw2DAEPxcR1ynhte4SPedEJ2Dyn9zoG",
+          "ts": 1796369947,
+          "kind": "buy",
+          "volume_usd": 28.686595041417227,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "65tgEqV6YdTFetwDgw1ispmmrbGm2gqprznThqP8c3NLKTnhbshYf3dwFoRWvVtMuPtYxZBJoUqgznapXP3i4kUG",
+          "ts": 1796369947,
+          "kind": "buy",
+          "volume_usd": 3.5762123844035756,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5wm85NMgL1SSX6dSUJjH5KnXzgXg4MVgkDtxjMioAPzgZEuh2ic1Lkse3mdbCq9FE8BBMnkpF3k3ohcBKNC9W8De",
+          "ts": 1796369947,
+          "kind": "buy",
+          "volume_usd": 0.5960326347671774,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3e2KWKGphUWyGPqumPmRs6ZvmUgnYeiQdfT2urZmrJzUs99WusXrac8DV9JZBWk62uN8dGLDZThym5QMj1zqz8j6",
+          "ts": 1796369946,
+          "kind": "sell",
+          "volume_usd": 228.38642895346487,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "53WNWWEej9KFio52BngrX1J2U6aVm9tz8vPHVTPtpVUwqfnnZr8VpVGmxv51WvgZ8tfiHKhsYqGUjvXkoWXxuozH",
+          "ts": 1796369922,
+          "kind": "sell",
+          "volume_usd": 0.1874247608963692,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "62ZJ5BviCxc2RFQN6oGeo8DPMchWhnQ3gc8Xq5cGHpDiAeiwMJcCzxqWx1rafEVoPgHTBW8YvD43PfiMCVczwy8o",
+          "ts": 1796369903,
+          "kind": "sell",
+          "volume_usd": 140.39789364332975,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2JdG5R2cueQf7eR3NdL9LGEHdSLqrMskd6YjDcx6qU2jo8Z22rsJghKRmE6pPe2ULnMzShpb8221M4UFnqsF7ZgX",
+          "ts": 1796369883,
+          "kind": "buy",
+          "volume_usd": 4.861794469676707,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "6kE355HtDsugbGP2KovstevEPCb1RPpqvFNo4rfdNcMfHbswsWmtHXZZxpaAt3fEn8qe3M2YGsr62TNamM1adX7",
+          "ts": 1796369870,
+          "kind": "sell",
+          "volume_usd": 38.14807859902741,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2WAwu1AgdBxhJqwm5GXgVf9TWEACNDpTzF8gkG8i91NDUBtxRgjVNMSGWYRLZ5WWeeh6eUFHjt4UmuGekt3nPyQx",
+          "ts": 1796369870,
+          "kind": "sell",
+          "volume_usd": 19.542635592812076,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2ASEK8TEAAwej9xf9nK62DxiqSEsLkiPAfpK4dtsVkCzWC9yL1QbJR1aBdyjQDrbFvafXPjF1XrGymqzKHNGvV4J",
+          "ts": 1796369864,
+          "kind": "sell",
+          "volume_usd": 8.794566648954316,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "44KmJk7zB3snvrpPJHqM4Mf19sdGgVkFpMweVPr212TCw27q3pKMBYRJUCyFN1AVuCFyjBPC32zgucxmRfKigB1s",
+          "ts": 1796369858,
+          "kind": "sell",
+          "volume_usd": 17.16489857727672,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "573S5SXDddXPw6fZGVEkiUM5rDDXTuGa14bqX21n7txRgjtK5JnYXXhExmzfqJLfpDQomjmB84o3A4qgBJV8oUNX",
+          "ts": 1796369857,
+          "kind": "sell",
+          "volume_usd": 2.9300398721771126,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2hXrciqKDj7fNphM92UakGNKbpfJ4CtWi2sYXLXYbYoLFQ5aJgTiSgbt2Xu5CrrziKptgXwFZw9AXWRy2uEt7V2b",
+          "ts": 1796369854,
+          "kind": "buy",
+          "volume_usd": 13.363044782531736,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "64gBDNLuzdXS5ST2akLH93dKJR9wBE31tTCSkoNuX3aVPiQVViocA51mwLiUD3TqBHxuhM6zaFcBBTXaw5QRLiid",
+          "ts": 1796369852,
+          "kind": "buy",
+          "volume_usd": 0.06560588313158822,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2Zkq9oGXMbCtVKGxzNvz7V5PtQL76W1DFXmeReQLe4H3FQ2NmvFL8PyiZ3U1kUiNLjoipEKfQ1AG8wQVVxeT2YXz",
+          "ts": 1796369852,
+          "kind": "buy",
+          "volume_usd": 11.337301713971568,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3RHwXGKvgLDu6G3keiDxtgz7Tf7L96TRCtGYc6uQfy7zmmUWt6x4NCMASY1jrG3xoDo5AYvx1ZhbAPrtbe6nTSnP",
+          "ts": 1796369849,
+          "kind": "buy",
+          "volume_usd": 6.678923192906183,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "WwPz2kreRXmiNnwPRgkaVnJcZx9QdXoPNPcfnV99WxbTkVa5UXzX9gEbN2hPcL7fJMxNtTiNZhxQ4d55t7uFr1x",
+          "ts": 1796369848,
+          "kind": "buy",
+          "volume_usd": 58.504945074495296,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4urN18fvSgdkeaz7mNsGZZBwLvQzqu3orv1bhJ5FxDwpqynDK6TWNbYC8pi4tqUTYfGaKKYwPmR6tLDNnVu6BStJ",
+          "ts": 1796369847,
+          "kind": "buy",
+          "volume_usd": 19.911598280652033,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3owreSCgHubQDDgGeCTEWMicyBdqgniejJoxtg7iKU7Z28VBiKuKJZDJqGCQgiRW2pJLZETzmTLA5YWYg3xQFrms",
+          "ts": 1796369840,
+          "kind": "buy",
+          "volume_usd": 30.22804699053328,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4dd9RWpTAjCMB4iTmwxuM6mnaZFH1GP3SZfHnKMvE2pRec3DFFoSebpEYW2eqfRbXF39NNJA1BA4RNETSJnKzZtQ",
+          "ts": 1796369840,
+          "kind": "buy",
+          "volume_usd": 4.854050856397496,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5Eg58sq7oyBHQ8S2V7KSPJpAT6W1KR6hjXj6xosnmBfuufCRPrmrRoHvdTUP2vCz5bXGzhJ3mqMieeCrhbDh3wja",
+          "ts": 1796369835,
+          "kind": "buy",
+          "volume_usd": 1.7862742582126563,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5o95LYrt2MB3PfYrj7GGvrfhovDe7hEveL6jHENEr9xoDTEjzHjgtoijBuZhwk54qH9x4tMhNcYB1xwKFDjQXT9o",
+          "ts": 1796369834,
+          "kind": "buy",
+          "volume_usd": 3.961745921027053,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5JqdM9MC8P4uJ7B5fZrjdAsvWuegpk44kN9tNGg256DMoxaY8LVC7v2wGZ3MD6Me6iYf6nqi9taTvZpy7oeJz9i6",
+          "ts": 1796369834,
+          "kind": "buy",
+          "volume_usd": 4.45962914540472,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5dRa8kqjRTqzoVLTZ6Hr7yLHHnKBPg5v5GKRwLXknWAwpKWD3pSxdNFqQpAsi8D8gtFFJ2V4GEtFxGRNoUFhMC2g",
+          "ts": 1796369834,
+          "kind": "buy",
+          "volume_usd": 0.22328324733124252,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2HHa4FHQjNLxdaf13Gkfqx9f5dZgRqsVh3ScgBnvbMD7WW9oNQT1BmieuCEeurEGy8ZiDsjsRqcznofCmwbgdsKc",
+          "ts": 1796369834,
+          "kind": "buy",
+          "volume_usd": 1.1246626811215759,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "45vvBMaFyDSRx5Hjoz4KWYnyg5bDdVnk5TZNSsWPkjHYsdGLJYoigiGUjYFp28Kz75U4WJfRiocbmWWpsDd1YBQD",
+          "ts": 1796369833,
+          "kind": "sell",
+          "volume_usd": 288.72322200951623,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5t5AYV6pxnwDFkw6bEgm1pbqugtXrhYmSt9YeUn1J5JwouAaTggSh5kgnVXyWkvbeZyy8sDJcVAnj8ToeKfoCBQS",
+          "ts": 1796369825,
+          "kind": "buy",
+          "volume_usd": 8.336155908900441,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4a8ZXmYGEkjzPqJVXt6fQAm2BDdgrNNrSK4qupA8wBKFVFBxZ759qvuY7fKKifZ9cyPZFmkJjq7BA5T4GXTFpCgv",
+          "ts": 1796369825,
+          "kind": "buy",
+          "volume_usd": 2.6110334108325017,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5zYo4FnxrsugEQaqAkKDejec5pQRV3d15eRthsQ68xXkUBcmTtFpgr9BDY8CdtLfVsfq67yhNDkLTFD4nhh3DfdD",
+          "ts": 1796369824,
+          "kind": "buy",
+          "volume_usd": 0.22347860846132855,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4vZqkvSVccDinm9oWcecM9nmUZ4S8HFx8BwqSPEnCLF5xkcpGEQHfUTxbmx9tzSQg9qQyvwjQYpNP8q7A13CrNTL",
+          "ts": 1796369824,
+          "kind": "buy",
+          "volume_usd": 40.900755472098915,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3gZFp388wFB9NmDxwUR2d16ionde2vgaff27RvQj9spbPHvPVBTbixiyCRwsC5gRYUXLmpmyEPPP6ut8xnbZ5uEn",
+          "ts": 1796369824,
+          "kind": "buy",
+          "volume_usd": 16.735242015661363,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "BGVhDCydxfky2wroUTNCEZLxB2trm5u9NQyFEQYjdoEHhQ47SstmwdyjsnNcR6q4B2oDRVsB2AHWsiBgdyUHQh7",
+          "ts": 1796369823,
+          "kind": "sell",
+          "volume_usd": 19.27915987199656,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4Mq7Y9NcZTo6wxCM79dBzgxDS8rkPu6MBCRG6FSAWuxUn4wH589YUnE8unKBbsP19t5qdygjLtti4E6yxooU6JsY",
+          "ts": 1796369823,
+          "kind": "buy",
+          "volume_usd": 119.10769429958836,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "64kkKDrfLeQa6iEgj1G45KDtXbE2naNKyWcudjNZWjrYJAJ3jWFSuPreGTRh2Eq7PXG2P21fMQXKfdjGB8RqMSRx",
+          "ts": 1796369823,
+          "kind": "sell",
+          "volume_usd": 310.9180577384772,
+          "is_anomalous": false
+        }
+      ]
+    },
+    {
+      "pool_address": "3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv",
+      "pair_name": "SOL / USDC",
+      "desk_role": "Unrelated Control Market (SOL/USDC)",
+      "reserve_usd": 5224999.5093,
+      "volume_24h_usd": 44083312.3869649,
+      "base_price_usd": 66.9201652353697,
+      "cg_base_mint": "So11111111111111111111111111111111111111112",
+      "cg_quote_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "rpc_verification": {
+        "found": true,
+        "program_owner": "CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK",
+        "program_label": "raydium_clmm",
+        "program_supported": true,
+        "mint_0": "So11111111111111111111111111111111111111112",
+        "mint_1": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "data_len": 1544,
+        "rpc_slot": 477298492
+      },
+      "ohlcv_1s_count": 25,
+      "latest_candle_ts": 1796371039,
+      "trades": [
+        {
+          "tx_hash": "2TUA6WpFqxXdB2nYBQDNEnctGqLk2pwH9Vh2YHpJtLSmRZqTruQH6uqrYnDisKg5qGYCdJ222ApUadxGhRipu2F3",
+          "ts": 1796371039,
+          "kind": "buy",
+          "volume_usd": 238.08072475144616,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4X1qiAg5ZovGWqKZEZCN9xLftAL5eiVwP4p1dhJsqwzX4zhsFdpL32EPr7p8HGTv4WKHBDBaNzMNVeSH42qL9mS5",
+          "ts": 1796371038,
+          "kind": "buy",
+          "volume_usd": 828.2547147302041,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4qjev4WC9jJfWhZZzQwxswAx1ygBu6WdYmMsodHWigH4s9pQ6qHgzGnyDkSRq43BFmANT1j9HMADHB7kLs2U7k4N",
+          "ts": 1796371038,
+          "kind": "buy",
+          "volume_usd": 101.66922768747777,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4oaZPDsc24sA32yeDDGEtDniErRc53MnE3sLJT8EiCXViLarF2CXdhDXm3utRFmw2Mjon9ugRh55sbiNSSFs32Xo",
+          "ts": 1796371038,
+          "kind": "buy",
+          "volume_usd": 440.2113941620224,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5YvQwrYnkdw5yDuS3eXyRrHr8hFfA4hGeTGQ8VqdHpUQbKXV5TnWha1RSDziuoR6oQBjDDSyNoM5zKepf3CKZgPN",
+          "ts": 1796371037,
+          "kind": "buy",
+          "volume_usd": 185.69021110980208,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4TWpwyNJDTAAV1LhV9mysdX7HFhZKtjjBfNzbzUPPsJrvAw38uVhtq2TrrMCiWEr21D9MvtAU5fv6Tmj88DVGJWs",
+          "ts": 1796371037,
+          "kind": "buy",
+          "volume_usd": 715.3990921129686,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4LWXAYqYJg6hS37ZyViLNN5knVrEcFpLmnNXcPqKYfQYv2EkJxh5qpJ14mtDbrVxVZdc8yKefCN946obJ6uLCeCm",
+          "ts": 1796371035,
+          "kind": "buy",
+          "volume_usd": 183.20867239497187,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5yGW2D4TWrnoJ3bxiBPFLY5ZKD3W3AHGE9NCXJb16MjPtQ8cSXVtX5CY4rixKmHV5E7a3WovdCH8xcj8TZPoZHzw",
+          "ts": 1796371032,
+          "kind": "sell",
+          "volume_usd": 100.03608661131167,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4XtDobWD7bPaH1thwogcHrxwXt5CwsK4KDay3CUsJswdSyW3BjFDDMXXrLyawU2wsm4s6fu7T4pUzj5XGRBgyuyW",
+          "ts": 1796371032,
+          "kind": "sell",
+          "volume_usd": 1022.5753119546911,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "QjZeCtbcF9PvpDea2t4jxMMYnCBVeaosXfbkU7AEGv4Y2bmwLWnpz7zpSxE6Uu8LDvUZP3SUVodrs31Bn1u4gRe",
+          "ts": 1796371032,
+          "kind": "sell",
+          "volume_usd": 92.46122995695734,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5UvFCQ33eWz8a2qP6DrASSAdso2MPqjitdz74KVHmKR8PZocG3NBnMxvkS6DXEXAS2WksiAeHTtvoKCzozfwTCmR",
+          "ts": 1796371032,
+          "kind": "sell",
+          "volume_usd": 421.5021442402356,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "45k7vwoAk94LxRtCRtjjaszA9ApXRL3XyJ8Mrhbi2vdkLuMWfJzu8tSXuYrzW5oMUBfRiBHyG1kiP3gKMS7QkFNk",
+          "ts": 1796371032,
+          "kind": "sell",
+          "volume_usd": 38.6746263643322,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2UtZ8UdTznjfpcGuWEGu9Kq13JqbfXjVdzBw6oVharRZzCuWakqNbVxNYiDbxY6UFvQEKrujck9CgrNrPradQ1BD",
+          "ts": 1796371032,
+          "kind": "sell",
+          "volume_usd": 399.40645967521976,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "22rawuP8HVaFP4tGadZdhqxXLxYNdpY6UGU5aGtD7DpZEwLcRNu1NXQZgUD8fX6rWCzAUMVYCykfqCjcrsg594HZ",
+          "ts": 1796371032,
+          "kind": "sell",
+          "volume_usd": 412.8485250865438,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5nKNVwctmFsgKY4T1avRmMFcKAwmQK1Gu6QwTxjcsLefAPhR2kWhU7fwth9mFAoo9GAqhKLekYe6wAhteTsmHG7E",
+          "ts": 1796371031,
+          "kind": "sell",
+          "volume_usd": 13.273873956235537,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2CXRqbqwRVu3DXAA8LevRSHzJ4KvrRyWaELZBT7i3jmwCq3wVerTiZzMwnLnVgFXBXxK92g8doYTsgR8SM9jRStU",
+          "ts": 1796371030,
+          "kind": "buy",
+          "volume_usd": 1595.677030537115,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4objEGifS71uhPKwDQA2WxTmdUYD4SFT8rUQxohqjH2h7nZb7ZRVYqwg1WBPejR7hkQwptoDcGhWeaEZgoNmGPjp",
+          "ts": 1796371030,
+          "kind": "buy",
+          "volume_usd": 676.6605536940214,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3q3imYj6qXgfvnYRy1o45QdhwM49YqP8jt9ph5dxCUH9gNSCZmWKNtxTNBusvKpHjH9cdCaeBJk5wNFvFpkwvNkM",
+          "ts": 1796371030,
+          "kind": "buy",
+          "volume_usd": 344.7012817881046,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "36ZugvxvFrJfmg9H7D8s67xZ9Fu1WWeqq85w5vqveSivCNWECRjE6SwdFnvN9jAhQNboWZGBNV1dLjwTGBSg6hoe",
+          "ts": 1796371030,
+          "kind": "buy",
+          "volume_usd": 398.6869408844659,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3ZxgeJpHW2nwZHGMBd737v6ZA2gErX1ysGQisP2SEBue7M9QNBC5b3q6CE4BNZ84oVPhYmkrYtxLEVfhGMvtfP1w",
+          "ts": 1796371030,
+          "kind": "buy",
+          "volume_usd": 254.87249168075272,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2SMBVTZUQxJseSgvZikzomuNqCNWMu8E5P4HZjAoZ3jM1EFzbtiod8prXAX6tKpgZqQNoF1j1nPKvufhzG9vujig",
+          "ts": 1796371030,
+          "kind": "buy",
+          "volume_usd": 85.71918081150169,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2nuCDd61YCfixeTYe1z7PpfUHDSMkHcFcxiJRoTB9HRi84tpAWZksdhCxHoins8sHyFqKaUeYSs867QBpvwhUPpG",
+          "ts": 1796371030,
+          "kind": "buy",
+          "volume_usd": 278.94655855391215,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4BQt7m8WHNMzsfn27CQafj58noCgcKS4nBM7V8upqVZnU7zFDwurWfjLjps2suXmnaP9a8rmPtqB7CTUmzXFce7W",
+          "ts": 1796371027,
+          "kind": "buy",
+          "volume_usd": 217.62436175841157,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "448rsPeyLP3iy43eqyVZ7s8eytEiDVWTm6qvJp737NBmZBMPy6vr9rT6pkmMaNTubapZWksHjHyncnJeY9t8xg1h",
+          "ts": 1796371027,
+          "kind": "buy",
+          "volume_usd": 594.1247913217919,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "43jf98ttFEcnZ4Vsrm9S6uUUsDk3AFRyoXGgGmY88bTVmGc2HwSdYy8MMCK3mzJNMeNbP1mtBTQ3JoeH1ctmTd7h",
+          "ts": 1796371027,
+          "kind": "buy",
+          "volume_usd": 109.2446068536893,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2KT5mMPaykAuSTYXyeBzM8wY2AgiqEdBUxRoxoZ4BVN579TAWUvjKNEoKACRmLJBG1Jy76mUV4qZjEems3dt3KXu",
+          "ts": 1796371027,
+          "kind": "buy",
+          "volume_usd": 124.1970933576114,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3nvBXbm519zLbEZnnGLPx6j9Lz657iXKyCHA71xiYVkMRNXtNVPeRUuBpV7QTTUox3RzHYwjGAHuUGjgMi6Ktfd9",
+          "ts": 1796371020,
+          "kind": "buy",
+          "volume_usd": 149.46199253600753,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2N7kqyveuBPYDvFhFaZYwsCWcftxnD3YMki6fkmeARS42b3FZBBPAhJoH7KsGCEvorJtgs9KVQGxFEQFmr4tYP8n",
+          "ts": 1796371020,
+          "kind": "sell",
+          "volume_usd": 734.4112721426794,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4zVVZL6RXGXUVYGb2geWS4tr1eHZN8HYM8b1EdaGZepcsP4Fn4U5Yy2BK6fy6Po5QptxgV2xNSsrZswJhyupy2Mq",
+          "ts": 1796371017,
+          "kind": "buy",
+          "volume_usd": 109.47337922576465,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "xYkw1FgPeNgsiXtgDfQKnJZdYRXXc8cXYSaK393udRgsjNEmsA4QW2UCT48MkKhGjwuME5vqoQiToe9LCRDj7xm",
+          "ts": 1796371016,
+          "kind": "buy",
+          "volume_usd": 1605.5287941567774,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5p1wNgmnauWtyFZ5NM6WdBzM9KVP8py51w1ChiR2zkYyaCCjrk3WSAoB9HUjzZcnMHAwVTVTaYBSwZ99r4skJWh5",
+          "ts": 1796371016,
+          "kind": "buy",
+          "volume_usd": 42.62924483577019,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2SrBT2zjwMTdkrjnAaPURWy7Vv1XPZKZWJEBK4hZcB7yWSDkuPTs5N4LjLB4KY1FjbgEAmH5PkECgSCbhbyzPZA",
+          "ts": 1796371016,
+          "kind": "buy",
+          "volume_usd": 4.195011524585584,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "Hj3MrjA6VqwBbVThw7uq9aAP1nUfeJPsJvaXbXWQogiV4edgfiQU47ehYzFZtkEBw8JB8dPxfrwjfC1Z5KWC6M3",
+          "ts": 1796371016,
+          "kind": "buy",
+          "volume_usd": 142.19090552901864,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5X6tkjJEScbKNGpMszoANP1SRQrHQZN2a8Xio2aZVcGU2Vt5e3WpqUX4jLGGtQVbKhgxuf6qE2dcm9pc6QkhgptX",
+          "ts": 1796371016,
+          "kind": "buy",
+          "volume_usd": 81.16820396592722,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "YCEudHB2KZQt2sovP4i4f72rwFAhKjM8nQAS71469zQQPAWaZ5QVrB2AG4cDtvynjJZdCehU8UF6jaUvWZn3fNA",
+          "ts": 1796371016,
+          "kind": "buy",
+          "volume_usd": 1212.192875219352,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2gD7FwZhLasKxVmcUXXF3GFi1yWbLv8KYh9eZFVNfxDHvJueuvSxtBmYc2FxadUvUF9HuHPhtmzzMSTfHYe4dCbL",
+          "ts": 1796371016,
+          "kind": "buy",
+          "volume_usd": 66.39483138345751,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5shzKh7PUT71FrfRpEWVXgTX9m6tiZ6pFXM2dsBsQ2BPcoj6h2FJ1SbSorLMGfEQVDM5MyR6iZx25rkpaahihMRz",
+          "ts": 1796371015,
+          "kind": "buy",
+          "volume_usd": 210.8606061001424,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3mkEZjFAeXehmrEE3okRK5dtg3GhpKbgYzpcDk9y8NF1xEGpFRpZeheNJm7zdp1KRAYGQNfRTiph99NwmFaSPMhB",
+          "ts": 1796371015,
+          "kind": "buy",
+          "volume_usd": 164.54352050428344,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "34xjfsfPntjxrUwVaYSN456NDCgQZgaL2cvCthUL5Ni8GVZkvM6dSUdgqvLuVRLKGKu6MJyFnUPfKT1zN88ARfWk",
+          "ts": 1796371015,
+          "kind": "buy",
+          "volume_usd": 48.84186295561655,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "yPRj1viBcF8nQ4MLR37JSMoqEWfWZNB1Nci7u5yeTTHFqxVwJgsy1ZDKNAkQV1gwBCS1DmiUtEVnjgUDbsqdoKT",
+          "ts": 1796371015,
+          "kind": "buy",
+          "volume_usd": 205.62651629211487,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4jDYMqmqpVUyGKjwsze3ASMDNmDmdtFiufCUzP7MK8Q3k7Bt3Jo9R4XENfjZ1nCw3pAWV7hGcYYNuwKECbZN5k1E",
+          "ts": 1796371015,
+          "kind": "buy",
+          "volume_usd": 94.94107297599513,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3W7PWnc2o7xeTamG8MZfKM7UxYRPi99evCSofTuSDLgtJadyjDWodx6DC2Ao1SLggNE8L5Nnt3D1zgxjfgdii9at",
+          "ts": 1796371015,
+          "kind": "buy",
+          "volume_usd": 20.809289642730537,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "sTD43K13SUiLKY4Szi38nVoaMBT9SKRnemHrQfPk79PDNuDrTNpiPJ4Ksmf1c1Tz25oUStZEZMDGrhAKLQKT7yu",
+          "ts": 1796371014,
+          "kind": "buy",
+          "volume_usd": 39.3268538353978,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "27FWbgN3Ggyz7aEHgCXXyeQjvxVqzLbaTm2swtC5LFRePjmDUFjpt37HuMfYutcK4jjWFUqwvrhmzCms5nTqAjKg",
+          "ts": 1796371014,
+          "kind": "buy",
+          "volume_usd": 177.60630183750345,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "8NGxauPocZ6FiyXL5fYQu19Hn8BnQySuRqt4GoUtCY6VZ9Wwbh3qSDHLc5q3MT5AtSgedzFz8tdDvbHNPRLpUjo",
+          "ts": 1796371014,
+          "kind": "buy",
+          "volume_usd": 308.5306795744511,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3Esa7C5s4du2MSaVk5ANSKJPquowiva6efRy87DmyYHwHDtsDubRVoRBiFW1L1qFh7vZfh3jkSnVA9Zye8dYsTq6",
+          "ts": 1796371014,
+          "kind": "buy",
+          "volume_usd": 224.46963455088468,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5F8DJHNNFA8FC4uYQcrxDUcoVUuBAFA22URNMN7ZnHxq4AgHz2JPdFZpwjqspyoYRHBr791XymXtvneG8ZsXHmb9",
+          "ts": 1796371013,
+          "kind": "buy",
+          "volume_usd": 7.921866065583833,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4fyf9DJiSrnx5GTS7g6Tade8j2L3tzWPSuGdmbvaoTDiv3KhQxUxgmqwsVRfCscQUpwYY8hUB4tWgFyJ9QZmMca3",
+          "ts": 1796371013,
+          "kind": "buy",
+          "volume_usd": 89.93880373829788,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2SX32MAL2bSaPXcNzKu8A87qzjFYSt87VFWxEvodBro4fk63xmU6VZ3aRUVb3YwUAnTtGrGf9RWPXvnfJGzeRyYq",
+          "ts": 1796371013,
+          "kind": "buy",
+          "volume_usd": 228.87827160638477,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2pNZwWP3nHhHUrpZJAcdEPDpatrH3ZyFk1jqcRxvosV2PfuuzH7JLK1kTA3iR9bJP1orDhspT8i6k37c4eAypZBC",
+          "ts": 1796371013,
+          "kind": "buy",
+          "volume_usd": 977.9319119522464,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5J9jW946V4p2rMFW8ZbL4bjjo5q4aoq5f2BcaVrmXkm33acniZt6UYxr8EcQfjYk3YCyKD2oW7HbPYVDspRbRCkV",
+          "ts": 1796371013,
+          "kind": "buy",
+          "volume_usd": 26.346390181343324,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4x9QZL7SC8eNsLJjZFkai49sajvUAuorSDXiNCMAo7YtX7tPfZs3GT4ZKQjGJsQJxcLxE2gWmXkhnjLDMCiARBkr",
+          "ts": 1796371013,
+          "kind": "buy",
+          "volume_usd": 23.207106048952966,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3ZDBi6tXEmJdUmXB8FhhnUcCkc93h5oqShEuxZQdAgUnTL3rzr2tz3JLbHymExvUKVhZNAKonejPMNoJ5jeiZZs5",
+          "ts": 1796371013,
+          "kind": "buy",
+          "volume_usd": 138.35940811038472,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "36yMKHowEDkdBEusBppfoWN3US4mTHVNqamwADbjYNHu8xJapq1Gn7hhNGWTMvuC1wWZUKieFpPjYg6sESqHYNRB",
+          "ts": 1796371013,
+          "kind": "buy",
+          "volume_usd": 120.49677753602462,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2F5uBe1eUWVxjfHCtMtQErG7DpEbcb7x7DLWdmzXGJySH8RCKWMPdq6n9DJy62D2uX3WZiaAyvgHcQFzfDXwa1Wq",
+          "ts": 1796371013,
+          "kind": "buy",
+          "volume_usd": 380.2542064105,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5RnwTrSYWXspGhMQSqcwiXNyd3AR586M8DqZTtdmmaSA7PBX4eeG2j6XVQRRWcxHjauNVvWXLEQpoyUBPZtMGsoM",
+          "ts": 1796371010,
+          "kind": "buy",
+          "volume_usd": 244.88070799151103,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4TH1AEyM9BoSxRJRARPiVaEWaTKeyqPknrYaYYrtaAa5mGG5YxAv448amPz7Qp4GEafMEhdNZZJgWyca7W3i6ugH",
+          "ts": 1796371010,
+          "kind": "buy",
+          "volume_usd": 99.62556812485883,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3YFMBQJxAyekH3kgZyCH18XxmHS2fpDRQgZCK3KiabWTZwkRKpe5tHMAjgfHFqAJhjMikb6iLCi4iEB7DJUfP445",
+          "ts": 1796371010,
+          "kind": "buy",
+          "volume_usd": 256.7660286795966,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3YFMBQJxAyekH3kgZyCH18XxmHS2fpDRQgZCK3KiabWTZwkRKpe5tHMAjgfHFqAJhjMikb6iLCi4iEB7DJUfP445",
+          "ts": 1796371010,
+          "kind": "buy",
+          "volume_usd": 279.88143748919134,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2KFsoSAufXSdrXKSjMM7fVXzu5kNftpfhryfu59x38zXZ2Kj9kDYK7sYQcCmJSdFcL2DMQGfSiZ8LPjCbXUrG6CD",
+          "ts": 1796371010,
+          "kind": "buy",
+          "volume_usd": 118.73443701670533,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2FTZ4uZSHXrUUUV9zJqr8kaGtTn3w2rVdARei52ATbvAYLCnsqh5nKjRaFwcbuxMJR717WgGreesR4gqJhyUZAaZ",
+          "ts": 1796371009,
+          "kind": "buy",
+          "volume_usd": 517.8930428194305,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "pH3uWpDiL3EqLUSETszknCbVRRFRtqgAnyPpQViEtceJffoS7mrF7DmvrYSpSr1N6t76HjdQdWC5GXwR89B6Mqn",
+          "ts": 1796371008,
+          "kind": "buy",
+          "volume_usd": 492.0087966410224,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "yZFhybwAvtP24sgxWJNg7WY2W2ySGh9zLEd3c6ZViDJQjb4WCm63pdpXzEcU5iw51dg7QXQJoKiBg93GDhN2MZ8",
+          "ts": 1796371006,
+          "kind": "sell",
+          "volume_usd": 195.76464610209672,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "63oe3kJ9LG2s77EE574kaVHqWoyboKxzEHmqzBRmY9PLPTyriMZjnjsGmJwd5z51e161FMef5v4c67LoFZEBxQR7",
+          "ts": 1796371003,
+          "kind": "sell",
+          "volume_usd": 500.2630320220829,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "43wF39rdkfYxf4PQCLsHHQ2ohVpGzxhCRG8C29LkQBHbBHBNzbrRkKn9MfRc4XoAiKE5RWMnerNXsTrMJqQ4uzbR",
+          "ts": 1796371003,
+          "kind": "sell",
+          "volume_usd": 28.73977100712463,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5JRM4rnw7hSLbgjYxbq4gwY2Ei6keXuV5fif7dHiQfxuSvcGYwLHqjj7ehcWdnWV9ytYCiv5j6srsAHueSpzRjMe",
+          "ts": 1796371002,
+          "kind": "sell",
+          "volume_usd": 458.4441618305395,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2d3FvwDBe4wRLWFYVXTNCSSihPpxDsaut9R6QFTJQRRbjp1LSbWzqKvg6wSYZ3dGHYgsd6ykfD4GDmcw11coLx3f",
+          "ts": 1796371002,
+          "kind": "sell",
+          "volume_usd": 129.33314394803298,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5ABhNAJkHJgS6suZC6A1T8Xe43TwMCAz3nXFEWuJgcJaVUBp5E4FvcdYnCLcsvGoxvzctrjqzbgDLYB8cbzKrQiR",
+          "ts": 1796371002,
+          "kind": "sell",
+          "volume_usd": 582.0239805853492,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4KEQKuExzoS8mHVHGXHnQTQozREhMnfUmfyH1N7LYnYgZp5MsdYMJZjMggG6VHEf11nJKsaGwbc3dXnDww2U1oD8",
+          "ts": 1796371002,
+          "kind": "sell",
+          "volume_usd": 61.45089289537737,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "57tg1LMPpaUppiCRsbrfr9CvpTkNY1h8vrsnFVDTEDnJVMAeHSBhtCNBwwrb9Unt9M2XDspTDt9QS4ibnZoaA8ry",
+          "ts": 1796371002,
+          "kind": "sell",
+          "volume_usd": 214.96236898030577,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3LLg1Qqvfp8N43gLxG7ouY7NrSwqMpTtW6B8tDqr57cmFWhec7pyJJRMhNsdj4vqhNBM85e1biv4SzdtDQZ8FmsX",
+          "ts": 1796371002,
+          "kind": "sell",
+          "volume_usd": 356.1686124815016,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4P8oB83WiASN5fE4mpamsU6tnAh64HTvhBqpeFp6g12fEB4GofT5JVNXsEca5T584JDnRBPZX88UyQ9vVQhwKoai",
+          "ts": 1796371001,
+          "kind": "buy",
+          "volume_usd": 19.920088225937143,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3oicuAUChNp566fbmK82Gknhx4ycMydBj4MUzfQZuErEE78eJBuDUp9racqFAEiyK1w3uHEo1Ynd57bJWuJzMrs1",
+          "ts": 1796371001,
+          "kind": "sell",
+          "volume_usd": 544.4775972834557,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3dgudTy1TRsfbaM8MNTc2DA6YveXEiEtK8bn9ru9F4KBzcwMh6jrg8jtNPCfFXiwJEnavEuCVEkyuuEWVEVw9vKT",
+          "ts": 1796371001,
+          "kind": "buy",
+          "volume_usd": 19.917962775824872,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "35yttY4EqP8fLASpFsL52GjzrxeuDpEkHMfpsVpn1f3FBYVxY9oPjR8VJAPv7ZBESNMMCXdPW8fePZxQPbKLHhXi",
+          "ts": 1796371001,
+          "kind": "sell",
+          "volume_usd": 277.2805297939557,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "23Td4ysMiCDWvtn3QBfaxPb4SxqkS5cehCt9JkaF7XkjqaFKJ6H6vkEMco94thLZAsHtCrGQq1XyPSG6TsFdpWAF",
+          "ts": 1796371001,
+          "kind": "sell",
+          "volume_usd": 558.7232478648654,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "22SumXgAy93eVB1UWmFzUhCcguPkMbTWEKkktBh1f6sbZWoLqLBLrse6a9oN4z3nvUqt4Srsnxzbq3Emx1j9or42",
+          "ts": 1796371001,
+          "kind": "sell",
+          "volume_usd": 92.22398590371,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "x65aBpNADUvixdUowM5RZfNw19Jzu7GqZ3vieCy2j7p6YfeVvA9SgKqiZjhQjwod1w4MqR5ABMpFeZWFqroXGMs",
+          "ts": 1796371000,
+          "kind": "buy",
+          "volume_usd": 20.01518661135035,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "51kbRYi2BPA4fvZCXA3xh9cr2W1xPHj7TXzbmGT7Vrb4jz8XnmkgPBDrCSd8yjcYNLu6DWvNb62MqbqrdenioWyf",
+          "ts": 1796371000,
+          "kind": "sell",
+          "volume_usd": 243.0835983069387,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4Chr4czedg7uQkzzG3LNNmzE2iF6WQJPPRn8GoDToeRRJ4KgiLZf5BGU1XxDB96UDU3wmuVz4oNzmDZWjttNpHoD",
+          "ts": 1796371000,
+          "kind": "sell",
+          "volume_usd": 145.28724898113217,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3vxsRVpJaVnzkBka6uHJEGrsYHH4GopyqkVNKdFs3jYgW6Xhrsum2eGAHnQgX8r9ACv26EjV5SiPtXEfEoPhG7jQ",
+          "ts": 1796371000,
+          "kind": "sell",
+          "volume_usd": 87.16868877837263,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2Afhq9WTS96Fx6k6n5Lzbda1H1AioavwpyDxprwNxacMdEXL5cBUNyxBZEDdTHaSe25roe93VRbwFFDhANDJHx38",
+          "ts": 1796371000,
+          "kind": "sell",
+          "volume_usd": 449.99851699070905,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5v95XAy9f8LiaxPL5LjRzhtx3BsKgLgR3jS8gpF6Q8KDZFXgBvjoZN4pa1ogzHwqMQywsJSitCfqw3g536aoGo7U",
+          "ts": 1796371000,
+          "kind": "sell",
+          "volume_usd": 161.91367377263603,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "UmCiJFHqH3sCtEXDSbFuLWG2wdBk2mXA52nWEtEbfZdbCw5pgcQU2psr1L8pfgQdmxin2yQx9kUnySG5Kx47PNp",
+          "ts": 1796371000,
+          "kind": "sell",
+          "volume_usd": 457.88526247209745,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "CRuzsRHHPbs3GKECtxaeR6ndRCTa32NstVs2sxGVtMp1eWN55MUSTqtoAp7mi9xcmPLgXziwE7WufsUPTuNYPbT",
+          "ts": 1796371000,
+          "kind": "sell",
+          "volume_usd": 73.23218410088631,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5QChpEm3WbjrVuFMPNEgjkkM4AJUeh4CPNqTfLRJhMf1CccPCWe43ZunUbcykqdEpKh1pD6sq9yZpCkKTpCNgz5L",
+          "ts": 1796370999,
+          "kind": "sell",
+          "volume_usd": 71.4599565671109,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2D4FURth2Rr89Cfgz6T2zUDkQDPFFk4sryQZ8fgWapDjZor11vFpV9EEgGDrzeL5xnvAT3yHxN3JBx7MbP5RfgTs",
+          "ts": 1796370999,
+          "kind": "sell",
+          "volume_usd": 512.1208387248329,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3uP9s3wjaE9LwFsfNKxh3m5CC7MuRrKvdqgRfkHnEyjAawSTCpkJhVzzN2ztddg9CR6xFa5r24FQKFEzWkJ9q9v8",
+          "ts": 1796370999,
+          "kind": "sell",
+          "volume_usd": 187.81926267141972,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3uP9s3wjaE9LwFsfNKxh3m5CC7MuRrKvdqgRfkHnEyjAawSTCpkJhVzzN2ztddg9CR6xFa5r24FQKFEzWkJ9q9v8",
+          "ts": 1796370999,
+          "kind": "sell",
+          "volume_usd": 134.4496037218352,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2oHokKwJXFEHQTpu83geFr9JE9ALSEBD5NzuQ4bCU9xGkPjM5cyiCrDgchTHa23PbyyvyovX6AKuttMDeXV7St5j",
+          "ts": 1796370999,
+          "kind": "sell",
+          "volume_usd": 124.35392316315743,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5UHFPWwCC18sLTXptv2WpR5Es8NhT8m44d7nF8pMKQJSfn8YzYHQTUHzhiKNwdNTP15jZ5PuRWrPSnZywUr5jfoK",
+          "ts": 1796370997,
+          "kind": "sell",
+          "volume_usd": 50.42010858424738,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3onavWs9X5B6FWnnKK1LBhsFDg6gf1ezXaNTZrg4ZiA7ezpyMrD8uBCA1zEJoVeU2Ue8kfXkfXFV8etKSYE7V2HV",
+          "ts": 1796370997,
+          "kind": "sell",
+          "volume_usd": 134.6159865677966,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2xwnqwQfm1hTZ1wpeQsmxsMXW1ftYHuTgB2P2JakegbXAFZjhkD2FHz8d5ku1b6dHwQ5Dxw4Tqx2CCCbuBbL2WDc",
+          "ts": 1796370997,
+          "kind": "sell",
+          "volume_usd": 583.3826506856396,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "5ThB4xEjxNsQ9mea1G8AgS7Ju2J61GKiFBGTMpFMatUNQ6XkQxLtKDa5X9cPL2uQajPKQBQCmiZWVNWC4rTgXs4p",
+          "ts": 1796370995,
+          "kind": "sell",
+          "volume_usd": 536.3450847042076,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4XRFP8LW4dgAjQEkb7nifbmMgGZvAZWSFx7bctiQYvfJbKsyoJi6yRfyVptqqEuRcGnZPgi3AT9TP2fziEXHX9pG",
+          "ts": 1796370992,
+          "kind": "sell",
+          "volume_usd": 133.96176963644763,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4pKs1FpWy9acLDKGgB6HTWSjYdoNKAUReNe79vytWgcEi5eugEcntdkGfpuyUDJwTmpks41Yuf5u9PX5uKq83Vpu",
+          "ts": 1796370992,
+          "kind": "sell",
+          "volume_usd": 131.77208425776138,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2wZJ8VVAFXZ2r2EnFBqbNQjAnGT1NxNyJj628keCpYWRdCzW4UhWAnG7e4yzPLCsXoqDL8SR5VgqysXWejvcSJif",
+          "ts": 1796370992,
+          "kind": "sell",
+          "volume_usd": 192.5730540136834,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "2kAyEwScszGxE3EMYLj8Ua2T3A25YNMAJhsm3BVfZVXuYFK1zDypBuX1xNMm3gJ9UEnK6rS957LBvSWfmwZ3Zhu6",
+          "ts": 1796370992,
+          "kind": "sell",
+          "volume_usd": 1.3349476791624102,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "4K2C2hfARkovFcv9xQtuczyFnA83gfWakA2TXpXvbrjAKXHB3iNzZsgGxR9jCdQMZcgfkKucJ6yGpDyTg6ChGGeC",
+          "ts": 1796370991,
+          "kind": "sell",
+          "volume_usd": 337.9364061469198,
+          "is_anomalous": false
+        },
+        {
+          "tx_hash": "3B49EK1dndHyvbFfvLeESb2UCnfjSjoLTi1rwYQ7rJNBxqywqWsmAsf8DZiRDarxBLHc4WNbHV2J7CQyW4vMrhhF",
+          "ts": 1796370991,
+          "kind": "sell",
+          "volume_usd": 253.18050006569723,
+          "is_anomalous": false
+        }
+      ]
+    }
+  ],
+  "attribution": "Powered by CoinGecko API (Analyst Plan) + Solana Mainnet RPC"
+}
