@@ -42,3 +42,13 @@ PYTHONPATH=src python3 -m haltmap.collector
 
 # 3. Preview the zero-key interactive desk console locally
 python3 -m http.server 8000 --directory docs
+
+## Screenshots
+### 1. Inside Hold Window (`T − 5m`) — Indirect `$STONK/SPYx` Pool Flagged Onchain
+[docs/screenshots/01-hold-window.png]
+
+### 2. Pre-Window (`T − 25m`) — Scheduled Hold Countdown
+[docs/screenshots/02-pre-window.png]
+
+### 3. Post-Activation Reopen Gate (`T + 20m`) — Fresh Non-Anomalous Prints Verified
+[docs/screenshots/03-reopen-gate.png]
