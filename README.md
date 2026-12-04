@@ -45,10 +45,10 @@ python3 -m http.server 8000 --directory docs
 
 ## Screenshots
 ### 1. Inside Hold Window (`T − 5m`) — Indirect `$STONK/SPYx` Pool Flagged Onchain
-[docs/screenshots/01-hold-window.png]
+![HaltMap Hold Window](docs/screenshots/01-hold-window.png)
 
 ### 2. Pre-Window (`T − 25m`) — Scheduled Hold Countdown
-[docs/screenshots/02-pre-window.png]
+![HaltMap Pre-Window](docs/screenshots/02-pre-window.png)
 
 ### 3. Post-Activation Reopen Gate (`T + 20m`) — Fresh Non-Anomalous Prints Verified
-[docs/screenshots/03-reopen-gate.png]
+![HaltMap Reopen Gate](docs/screenshots/03-reopen-gate.png)
